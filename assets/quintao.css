@@ -480,3 +480,19 @@ body.show-cta .hcta.btn-go{transition-delay:0s}
 body.show-cta .hcta.btn-go{transition-delay:0s}
 .btn-go:hover{background-color:#fff;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 100%;background-size:100% 2px}
 .btn-go::before{background:radial-gradient(120% 160% at 0% 50%,rgba(227,83,54,.38),transparent 62%)}
+
+/* hover final do "Iniciar um projeto": o laranja nasce na borda esquerda (como o reflexo dos cards de Serviços)
+   e se espalha até preencher o botão; o texto vira branco e a seta anda. Sem linha e sem borda. */
+.btn-go,.btn-go:hover{background-image:none;background-size:auto}
+.btn-go:hover{background-color:#fff;color:#fff;box-shadow:0 8px 26px rgba(227,83,54,.35)}
+.btn-go::before{display:block;inset:0;border-radius:inherit;opacity:1;transform:none;background:var(--accent);clip-path:circle(0% at 0% 50%);transition:clip-path .7s cubic-bezier(.65,0,.35,1)}
+.btn-go:hover::before{opacity:1;clip-path:circle(150% at 0% 50%)}
+.btn-go:hover::after{animation:none;opacity:0}
+.btn-go{transition:color .35s ease .15s,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
+.hcta.btn-go{transition:color .35s ease .15s,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
+body.show-cta .hcta.btn-go{transition-delay:.15s,0s,0s,0s,0s,0s,0s,0s}
+.btn-go:hover .go{transform:translateX(4px)}
+.btn-go{transition:color .25s ease,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
+.hcta.btn-go{transition:color .25s ease,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
+body.show-cta .hcta.btn-go{transition-delay:0s}
+.btn-go:hover,body.show-cta .hcta.btn-go:hover{transition:color .4s ease .14s,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
