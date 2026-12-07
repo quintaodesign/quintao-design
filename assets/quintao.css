@@ -530,3 +530,26 @@ body.show-cta .hcta.btn-go{transition-delay:0s}
 /* luz da borda mais rápida, no ritmo da referência */
 .btn-go{animation-duration:1.8s}
 .hcta.btn-go{animation:none}
+
+/* ===== Legibilidade: tamanhos mínimos em qualquer tela ===== */
+.t12,.lbl,.tags span,.chip,.search input{font-size:max(12px,calc(12*var(--u)))}
+.cases .case .meta .t12{font-size:max(12px,calc(12*min(var(--u),1px)))}
+.t14,.cl .who .cap,.fcols h6{font-size:max(13px,calc(14*var(--u)))}
+.cl .who .cap,.fcols h6{font-size:max(12px,calc(12*var(--u)))}
+nav{font-size:max(13px,calc(14*var(--u)))}
+.btn{font-size:max(14px,calc(14*var(--u)))}
+.hcta{font-size:max(13px,calc(13*var(--u)))}
+.tcard .stars{font-size:max(14px,calc(16*var(--u)))}
+@media (max-width:1100px){.t12,.lbl{font-size:max(12px,calc(12*var(--u)))}}
+@media (max-width:760px){
+  .t12,.lbl,.tags span,.cl .who .cap,.fcols h6{font-size:12px}
+  .t14{font-size:14px}
+  .hero-cta .btn{font-size:14px}
+  body.show-cta .hcta{font-size:12.5px}
+}
+
+/* ===== Telas grandes (Quad HD e afins): o site cresce um pouco além de 1440, até +15% ===== */
+@media (min-width:1601px){
+  :root{--u:min(1.15px, calc(1px + (100vw - 1600px) / 6400))}
+  .hero{--u:min(calc(100vw / 1440), calc(100vh / 900), 1.15px, calc(1px + (100vw - 1600px) / 6400))}
+}
