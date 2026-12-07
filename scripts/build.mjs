@@ -73,7 +73,7 @@ for (const file of walk(OUT)) {
   const Q = QRender(root);
 
   // conteúdo pronto
-  html = html.replace('<div data-inc="header"></div>', Q.HEADER).replace('<div data-inc="cta"></div>', Q.CTA).replace('<div data-inc="faq"></div>', Q.FAQ_BLOCK);
+  html = html.replace('<div data-inc="header"></div>', Q.HEADER).replace('<div data-inc="cta"></div>', Q.CTA).replace('<div data-inc="footer"></div>', Q.FOOTER).replace('<div data-inc="faq"></div>', Q.FAQ_BLOCK);
   if (page === 'case') html = html.replace('<main id="main"></main>', `<main id="main">${Q.caseMain(slug)}</main>`);
   if (page === 'post') html = html.replace('<main id="main"></main>', `<main id="main">${Q.postMain(slug)}</main>`);
   for (const [id, inner] of Object.entries(Q.lists(page))) {

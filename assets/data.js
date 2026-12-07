@@ -13,7 +13,7 @@ window.SITE = {
   linkedin: 'https://www.linkedin.com/in/jhonattas-quint%C3%A3o/',
   // WhatsApp do atendimento: só números, com 55 + DDD (ex.: '5521999999999').
   // Enquanto estiver vazio, os botões de WhatsApp ficam escondidos.
-  whatsapp: '',
+  whatsapp: '5521966723524',
   // Chave de acesso do Web3Forms (web3forms.com): com ela, o formulário manda os pedidos para o seu e-mail.
   // Ela é pública por natureza (fica no código do site); não é senha.
   formKey: '',
@@ -23,7 +23,7 @@ window.SITE = {
 window.CASES = [
   {
     slug: 'caires-engenharia', name: 'Caires Engenharia', cat: 'Identidade visual', industry: 'Engenharia', year: '2025', duration: '1 mês',
-    cover: 'images/caires.webp', thumb: 'images/caires/01.webp', alt: 'Fachada de prédio em preto e branco com o símbolo da Caires Engenharia em verde e branco',
+    cover: 'images/caires.webp', thumb: 'videos/caires-01.mp4', alt: 'Fachada de prédio em preto e branco com o símbolo da Caires Engenharia em verde e branco',
     summary: 'Uma marca que traduz rigor técnico em confiança: a Caires Engenharia ganhou uma identidade à altura do trabalho que entrega.',
     context: 'A Caires Engenharia atua em projetos e obras para clientes residenciais e comerciais. É um mercado em que o contrato depende de confiança: antes da primeira visita técnica, o cliente precisa acreditar que a empresa vai entregar no prazo e com rigor.',
     problem: {
@@ -51,7 +51,7 @@ window.CASES = [
     ],
     touchpoints: ['Papelaria e propostas comerciais', 'Uniformes e EPIs', 'Fachada e sinalização', 'Apresentações', 'Redes sociais'],
     outcome: 'A Caires ganhou uma marca à altura do seu trabalho: consistente da proposta comercial ao colete da equipe e reconhecível em um setor visualmente repetitivo.',
-    layout: ['S01', 'S02', 'images/caires/01.webp', 'S03', 'S04', 'images/caires/05.webp', 'images/caires/06.webp', 'S05', 'images/caires/04.webp', 'images/caires/07.webp', 'S06', 'images/caires/02.webp', 'images/caires/03.webp', 'images/caires/08.webp', 'images/caires/09.webp', 'images/caires/10.webp', 'images/caires/11.webp', 'images/caires/12.webp', 'images/caires/13.webp', 'S07', 'images/caires/14.webp'],
+    layout: ['S01', 'S02', 'videos/caires-01.mp4', 'S03', 'S04', 'images/caires/05.webp', 'images/caires/06.webp', 'S05', 'images/caires/04.webp', 'images/caires/07.webp', 'S06', 'images/caires/02.webp', 'images/caires/03.webp', 'images/caires/08.webp', 'images/caires/09.webp', 'images/caires/10.webp', 'images/caires/11.webp', 'images/caires/12.webp', 'images/caires/13.webp', 'S07', 'images/caires/14.webp'],
   },
   {
     slug: 'kingdom-poke', name: 'Kingdom Poke', cat: 'Identidade visual', industry: 'Alimentação', year: '2024', duration: '2 meses',
@@ -120,7 +120,7 @@ window.CASES = [
   },
   {
     slug: 'acougue-boi-gordo', name: 'Açougue Boi Gordo', cat: 'Identidade visual', industry: 'Alimentação', year: '2025', duration: '1 mês',
-    cover: 'images/boi-gordo.webp', thumb: 'images/acougue-boi-gordo/01.webp', alt: 'Letreiro vermelho luminoso do Açougue Boi Gordo em fachada escura',
+    cover: 'images/boi-gordo.webp', thumb: 'videos/acougue-boi-gordo-01.mp4', alt: 'Letreiro vermelho luminoso do Açougue Boi Gordo em fachada escura',
     summary: 'Tradição de bairro com padrão de casa de carnes: uma marca que mostra a qualidade do balcão antes mesmo de o cliente entrar.',
     context: 'O Açougue Boi Gordo é um açougue de bairro que vive da confiança de clientes fiéis e disputa espaço com supermercados e aplicativos de entrega.',
     problem: {
@@ -148,7 +148,7 @@ window.CASES = [
     ],
     touchpoints: ['Fachada e letreiro luminoso', 'Embalagens e etiquetas de cortes', 'Uniformes e aventais', 'Sacolas', 'Redes sociais', 'Frota'],
     outcome: 'O Boi Gordo já nasce com cara de casa de carnes, e não de mais um açougue: uma marca que chama atenção na rua e valoriza o produto do balcão à embalagem.',
-    layout: ['S01', 'S02', 'images/acougue-boi-gordo/01.webp', 'S03', 'S04', 'images/acougue-boi-gordo/02.webp', 'images/acougue-boi-gordo/03.webp', 'S05', 'images/acougue-boi-gordo/07.webp', 'images/acougue-boi-gordo/08.webp', 'images/acougue-boi-gordo/18.webp', 'images/acougue-boi-gordo/12.webp', 'images/acougue-boi-gordo/17.webp', 'S06', 'images/acougue-boi-gordo/04.webp', 'images/acougue-boi-gordo/05.webp', 'images/acougue-boi-gordo/06.webp', 'images/acougue-boi-gordo/09.webp', 'images/acougue-boi-gordo/10.webp', 'images/acougue-boi-gordo/11.webp', 'images/acougue-boi-gordo/13.webp', 'images/acougue-boi-gordo/15.webp', 'images/acougue-boi-gordo/16.webp', 'S07', 'images/acougue-boi-gordo/14.webp'],
+    layout: ['S01', 'S02', 'videos/acougue-boi-gordo-01.mp4', 'S03', 'S04', 'images/acougue-boi-gordo/02.webp', 'images/acougue-boi-gordo/03.webp', 'S05', 'images/acougue-boi-gordo/07.webp', 'images/acougue-boi-gordo/08.webp', 'images/acougue-boi-gordo/18.webp', 'images/acougue-boi-gordo/12.webp', 'images/acougue-boi-gordo/17.webp', 'S06', 'images/acougue-boi-gordo/04.webp', 'images/acougue-boi-gordo/05.webp', 'images/acougue-boi-gordo/06.webp', 'images/acougue-boi-gordo/09.webp', 'images/acougue-boi-gordo/10.webp', 'images/acougue-boi-gordo/11.webp', 'images/acougue-boi-gordo/13.webp', 'images/acougue-boi-gordo/15.webp', 'images/acougue-boi-gordo/16.webp', 'S07', 'images/acougue-boi-gordo/14.webp'],
   },
   {
     slug: 'borogodo', name: 'Borogodó', cat: 'Identidade visual', industry: 'Moda', year: '2025', duration: '1 mês',

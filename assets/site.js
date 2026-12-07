@@ -22,7 +22,7 @@ window.QLOGO = LOGO;
    --------------------------------------------------------- */
 $$('[data-inc]').forEach(el => {
   const k = el.dataset.inc;
-  el.outerHTML = { header: QR.HEADER, cta: QR.CTA, faq: QR.FAQ_BLOCK }[k] || '';
+  el.outerHTML = { header: QR.HEADER, cta: QR.CTA, footer: QR.FOOTER, faq: QR.FAQ_BLOCK }[k] || '';
 });
 $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 

@@ -73,20 +73,8 @@ G.QRender = function (ROOT) {
   <button class="btn" type="submit">${roll('Enviar mensagem')}</button>
 </form>`;
 
-  const CTA = `
-<section class="cta" id="cta">
-  <div class="cgrid">
-    <div class="cl">
-      <p>Se a sua marca ainda parece menor do que o seu negócio, <b>vamos conversar sobre como mudar isso.</b></p>
-      <div class="who"><i style="background-image:url(${A('images/jhonattas.webp')})"></i><div><div class="t14">/Jhonattas Quintão</div><div class="cap">Fundador e Diretor de Criação</div></div></div>
-    </div>
-    <div class="cr">
-      <h2 class="sw">Vamos<br>conversar.</h2>
-      <p class="t12 intro">Conte um pouco sobre o seu negócio. Numa conversa de 15 minutos, entendemos o momento da sua marca e explicamos <b>os próximos passos.</b></p>
-      ${FORM_FULL()}
-      <p class="t12 note">${NOTE}</p>
-    </div>
-  </div>
+  /* letreiro + rodapé (vai junto com o CTA; na página de contato vai sozinho, sem um segundo formulário) */
+  const FOOT = `
   <div class="fmq">
     ${mq('Estratégia|Identidade Visual|Web Design')}
     ${mq('Design Gráfico|Branding|UX/UI', 'rev')}
@@ -114,6 +102,24 @@ G.QRender = function (ROOT) {
     </div>
   </footer>
   <div class="fbot"><span class="lbl">© <span data-year>${new Date().getFullYear()}</span> Quintão Design. Todos os direitos reservados.</span><span class="lbl">Criado pela <b>Quintão</b></span></div>
+`;
+  const FOOTER = `<section class="cta cta-foot" id="cta">${FOOT}</section>`;
+
+  const CTA = `
+<section class="cta" id="cta">
+  <div class="cgrid">
+    <div class="cl">
+      <p>Se a sua marca ainda parece menor do que o seu negócio, <b>vamos conversar sobre como mudar isso.</b></p>
+      <div class="who"><i style="background-image:url(${A('images/jhonattas.webp')})"></i><div><div class="t14">/Jhonattas Quintão</div><div class="cap">Fundador e Diretor de Criação</div></div></div>
+    </div>
+    <div class="cr">
+      <h2 class="sw">Vamos<br>conversar.</h2>
+      <p class="t12 intro">Conte um pouco sobre o seu negócio. Numa conversa de 15 minutos, entendemos o momento da sua marca e explicamos <b>os próximos passos.</b></p>
+      ${FORM_FULL()}
+      <p class="t12 note">${NOTE}</p>
+    </div>
+  </div>
+  ${FOOT}
 </section>`;
 
   const LROW = (l, r, dot = true) => `<div class="lrow"><span class="lbl">${dot ? '<span class="dt"></span>' : ''}${l}</span><span class="c">+</span><span class="lbl">${r}</span></div>`;
@@ -131,7 +137,7 @@ G.QRender = function (ROOT) {
 <article class="case" data-cat="${c.industry}" data-q="${(c.name + ' ' + c.positioning.statement + ' ' + c.industry + ' ' + c.cat + ' ' + c.slug).toLowerCase()}">
   <div class="bg px" data-speed="0.12"><img src="${A(c.cover)}" alt="" loading="lazy"></div>
   <a href="${U.case(c.slug)}" class="card">
-    <div class="th${c.thumb ? ' motion' : ''}">${c.video ? media(c.video, c.alt, '', c.cover) : `<img src="${A(c.thumb || c.cover)}" alt="${c.alt}" loading="lazy">`}
+    <div class="th${c.thumb ? ' motion' : ''}">${c.video || (c.thumb && isVid(c.thumb)) ? media(c.video || c.thumb, c.alt, '', c.cover) : `<img src="${A(c.thumb || c.cover)}" alt="${c.alt}" loading="lazy">`}
       <i class="corner tl"></i><i class="corner tr2"></i><i class="corner bl"></i><i class="corner br"></i>
       <span class="clogo">${c.name}</span></div>
     <div class="meta"><h3>${c.name} — ${c.positioning.statement}</h3><span class="t12">${c.year} . ${c.industry}</span></div>
@@ -231,6 +237,6 @@ G.QRender = function (ROOT) {
     contact: { ctForm: FORM_FULL() },
   }[page] || {});
 
-  return { A, U, WA, WA_SHOW, waLink, WA_ICON, NOTE, roll, br, media, LOGO, HEADER, FORM_FULL, CTA, LROW, FAQ_BLOCK, mq, caseCard, postCard, testimonialCards, caseMain, postMain, lists };
+  return { A, U, WA, WA_SHOW, waLink, WA_ICON, NOTE, roll, br, media, LOGO, HEADER, FORM_FULL, CTA, FOOTER, LROW, FAQ_BLOCK, mq, caseCard, postCard, testimonialCards, caseMain, postMain, lists };
 };
 })(typeof window !== 'undefined' ? window : globalThis);
