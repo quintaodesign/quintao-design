@@ -526,3 +526,7 @@ body.show-cta .hcta.btn-go{transition-delay:0s}
 .btn-go .fx::after{inset:-8px;filter:blur(12px);opacity:1}
 .btn-go:hover .fx::before,.btn-go:hover .fx::after{background:var(--accent)}
 .btn-go:hover .fx::after{opacity:.7;filter:blur(16px)}
+
+/* luz da borda mais rápida, no ritmo da referência */
+.btn-go{animation-duration:1.8s}
+.hcta.btn-go{animation:none}
