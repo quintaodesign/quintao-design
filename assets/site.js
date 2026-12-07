@@ -76,7 +76,8 @@ R.contact = () => {
 $$('.js-note').forEach(el => { el.innerHTML = NOTE; });
 /* botões de WhatsApp: flutuante (sempre visível) e os marcados com .js-wa nas páginas */
 $$('.js-wa').forEach(a => { if (!WA_SHOW) return a.remove(); a.href = waLink(); a.target = '_blank'; a.rel = 'noopener'; a.insertAdjacentHTML('afterbegin', WA_ICON); });
-if (WA_SHOW) { const fab = document.createElement('a'); fab.className = 'wa-fab on'; fab.href = waLink(); fab.target = '_blank'; fab.rel = 'noopener'; fab.setAttribute('aria-label', 'Conversar no WhatsApp'); fab.innerHTML = WA_ICON; B.appendChild(fab); }
+let waFab = null;
+if (WA_SHOW) { const fab = waFab = document.createElement('a'); fab.className = 'wa-fab'; fab.href = waLink(); fab.target = '_blank'; fab.rel = 'noopener'; fab.setAttribute('aria-label', 'Conversar no WhatsApp'); fab.innerHTML = WA_ICON; B.appendChild(fab); }
 
 /* imagens com data-src="images/..." nas páginas estáticas */
 $$('[data-src]').forEach(el => { el.src = A(el.dataset.src); });
@@ -98,19 +99,15 @@ const faqEl = $('#faq');
 if (faqEl) {
   faqEl.innerHTML = FAQ.map((f, i) => `
   <div class="qa"><button aria-expanded="false"><span class="q"><span class="lbl">${String(i + 1).padStart(2, '0')}</span>${f[0]}</span><span class="ic"></span></button>
-  <div class="ans"><p data-full="${f[1]}"></p></div></div>`).join('');
-  const typeIn = p => {
-    const full = p.dataset.full; let i = 0; clearInterval(p._t); p.textContent = '';
-    p._t = setInterval(() => { p.textContent = full.slice(0, i += 4); if (i >= full.length) { p.textContent = full; clearInterval(p._t); } }, 16);
-  };
+  <div class="ans"><p>${f[1]}</p></div></div>`).join('');
   // altura anima até o valor medido e depois fica "auto" (não corta no resize nem quando a fonte carrega)
   const settle = a => { const done = e => { if (e.propertyName !== 'height') return; a.removeEventListener('transitionend', done); if (a.parentElement.classList.contains('open')) a.style.height = 'auto'; }; a.addEventListener('transitionend', done); };
-  const open = qa => { const a = $('.ans', qa), p = $('p', a); p.textContent = p.dataset.full; const h = a.scrollHeight; p.textContent = ''; qa.classList.add('open'); $('button', qa).setAttribute('aria-expanded', 'true'); a.style.height = h + 'px'; settle(a); typeIn(p); };
+  const open = qa => { const a = $('.ans', qa); qa.classList.add('open'); $('button', qa).setAttribute('aria-expanded', 'true'); a.style.height = a.scrollHeight + 'px'; settle(a); };
   const close = qa => { const a = $('.ans', qa); if (!qa.classList.contains('open')) return; a.style.height = a.scrollHeight + 'px'; void a.offsetHeight; qa.classList.remove('open'); $('button', qa).setAttribute('aria-expanded', 'false'); a.style.height = '0px'; };
   $$('.qa', faqEl).forEach(qa => $('button', qa).addEventListener('click', () => {
     const was = qa.classList.contains('open'); $$('.qa', faqEl).forEach(close); if (!was) open(qa);
   }));
-  const f = $('.qa', faqEl), fp = $('p', f); fp.textContent = fp.dataset.full; f.classList.add('open'); $('button', f).setAttribute('aria-expanded', 'true'); $('.ans', f).style.height = 'auto';
+  const f = $('.qa', faqEl); f.classList.add('open'); $('button', f).setAttribute('aria-expanded', 'true'); $('.ans', f).style.height = 'auto';
 }
 
 /* ---------------------------------------------------------
@@ -337,6 +334,11 @@ function onScroll() {
     clearTimeout(hdr._idle); hdr._idle = setTimeout(() => hdr.classList.remove('hide'), 450);
   }
   lastY = y;
+  // WhatsApp e "Iniciar um projeto" no header só aparecem depois do topo; somem quando o formulário do rodapé entra na tela
+  const footCta = $('#cta'), footIn = footCta && footCta.getBoundingClientRect().top < vh * .85;
+  const past = y > (heroIn ? vh * .75 : 320);
+  if (waFab) waFab.classList.toggle('on', past);
+  B.classList.toggle('show-cta', past && !footIn && !/contato/.test(location.pathname));
   if (heroIn && y < vh * 1.3) heroIn.style.transform = `translate3d(0,${-y * .22}px,0)`;
   if (big) {
     const r = big.getBoundingClientRect();
