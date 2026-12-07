@@ -451,3 +451,11 @@ body.menu-open .hcta{opacity:0;visibility:hidden}
   #hdr .qlogo{transition:width .6s var(--ease),height .6s var(--ease)}
   body.show-cta #hdr .qlogo{width:118px;height:auto}
 }
+
+/* hover do "Iniciar um projeto": só troca de cor (branco -> laranja da marca) */
+.btn-go::before{display:none}
+.btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
+.btn-go:hover{background:var(--accent);color:#fff}
+.btn-go:hover .go{transform:none}
+.hcta.btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
+body.show-cta .hcta.btn-go{transition-delay:0s}
