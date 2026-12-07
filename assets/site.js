@@ -414,7 +414,7 @@ function ready() {
   if (location.hash) { const t = document.getElementById(location.hash.slice(1)); t && setTimeout(() => jumpTo(t), 50); }
 }
 const HERO_BG = 'images/caires.webp';
-const HERO_VIDEO = 'videos/showreel-v16.mp4';
+const HERO_VIDEO = 'videos/showreel-v14-bento.mp4';
 // abertura da home: só o logo se montando
 function intro() { introLogo(); }
 // versão clean: tela preta só com o logo se montando no centro; depois ele sobe até o header e corre para a esquerda abrindo o site
