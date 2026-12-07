@@ -472,3 +472,11 @@ body.show-cta .hcta.btn-go{transition-delay:0s}
 .btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
 .hcta.btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
 body.show-cta .hcta.btn-go{transition-delay:0s}
+
+/* efeito dos cards de Serviços aplicado ao botão: reflexo vindo da esquerda mais visível
+   + linha laranja que se desenha da esquerda para a direita (igual à linha do card) */
+.btn-go{background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 100%;background-size:0 2px;transition:background-size .8s var(--ease),background-color .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
+.hcta.btn-go{transition:background-size .8s var(--ease),background-color .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
+body.show-cta .hcta.btn-go{transition-delay:0s}
+.btn-go:hover{background-color:#fff;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 100%;background-size:100% 2px}
+.btn-go::before{background:radial-gradient(120% 160% at 0% 50%,rgba(227,83,54,.38),transparent 62%)}
