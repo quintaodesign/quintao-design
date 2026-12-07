@@ -496,3 +496,33 @@ body.show-cta .hcta.btn-go{transition-delay:.15s,0s,0s,0s,0s,0s,0s,0s}
 .hcta.btn-go{transition:color .25s ease,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
 body.show-cta .hcta.btn-go{transition-delay:0s}
 .btn-go:hover,body.show-cta .hcta.btn-go:hover{transition:color .4s ease .14s,box-shadow .6s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
+
+/* ===== "Iniciar um projeto" (ref.: botão "Vamos conversar" do site no Framer) =====
+   parado: uma luz laranja gira em volta da borda, com brilho para fora
+   hover: a borda inteira acende e o laranja se espalha a partir da esquerda até preencher */
+@property --go-a{syntax:'<angle>';inherits:true;initial-value:0deg}
+.btn-go{overflow:visible;background:transparent!important;--go-a:0deg;animation:go-spin 3.6s linear infinite}
+.btn-go::after{content:"";display:block;position:absolute;inset:0;left:0;width:auto;z-index:-2;border-radius:inherit;background:#fff;transform:none;animation:none;opacity:1}
+.btn-go:hover::after{animation:none;opacity:1}
+.btn-go::before{z-index:-1}
+.btn-go .fx{position:absolute;inset:-2px;border-radius:999px;pointer-events:none}
+.btn-go .fx::before,.btn-go .fx::after{content:"";position:absolute;inset:0;border-radius:inherit;background:conic-gradient(from var(--go-a),transparent 0deg,transparent 220deg,rgba(227,83,54,.35) 270deg,#ff5a36 320deg,transparent 360deg);transition:opacity .5s var(--ease)}
+.btn-go .fx::before{z-index:1;padding:2px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.btn-go .fx::after{z-index:-3;inset:-3px;filter:blur(10px);opacity:.9}
+/* hover: anel completo aceso */
+.btn-go .fx i,.btn-go .fx b{display:none}
+.btn-go:hover .fx::before,.btn-go:hover .fx::after{background:var(--accent)}
+.btn-go:hover .fx::after{opacity:.75;filter:blur(14px)}
+.btn-go:hover{box-shadow:none}
+@keyframes go-spin{to{--go-a:360deg}}
+/* header: espaço apertado, fica só o hover de preenchimento */
+.hcta.btn-go{overflow:hidden;animation:none}
+.hcta .fx{display:none}
+@media (prefers-reduced-motion:reduce){.btn-go{animation:none}}
+/* luz do anel mais visível */
+.btn-go .fx{inset:-2.5px}
+.btn-go .fx::before,.btn-go .fx::after{background:conic-gradient(from var(--go-a),transparent 0deg,transparent 200deg,rgba(255,90,54,.5) 250deg,#ff5a36 300deg,#ffb199 318deg,#ff5a36 330deg,transparent 360deg)}
+.btn-go .fx::before{padding:2.5px}
+.btn-go .fx::after{inset:-8px;filter:blur(12px);opacity:1}
+.btn-go:hover .fx::before,.btn-go:hover .fx::after{background:var(--accent)}
+.btn-go:hover .fx::after{opacity:.7;filter:blur(16px)}
