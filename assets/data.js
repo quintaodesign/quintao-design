@@ -186,6 +186,244 @@ window.CASES = [
 
 /* ---------------- Insights (blog) ---------------- */
 window.POSTS = [
+  /* links internos nos textos: href="/projetos/..." (o site ajusta o caminho sozinho) */
+  {
+    slug: 'quanto-custa-uma-identidade-visual', title: 'Quanto custa uma identidade visual em 2026?',
+    excerpt: 'Faixas de preço, o que entra em cada uma e como decidir quanto investir na marca do seu negócio.',
+    date: '7 de dez. de 2026', read: '7 min de leitura', cat: 'Dicas de design', tags: ['Identidade visual', 'Investimento', 'Branding'],
+    image: 'images/kingdom-poke/07.webp', alt: 'Papel de embalagem estampado da Kingdom Poke ao lado de um corte de salmão fresco',
+    intro: 'É a primeira pergunta de quase todo mundo que pensa em criar ou renovar a marca, e a resposta honesta é: depende. Mas depende de coisas bem concretas. Neste guia, explicamos o que faz o preço de uma identidade visual variar, quais são as faixas mais comuns para pequenos e médios negócios e como decidir quanto faz sentido investir no momento da sua empresa.',
+    sections: [
+      ['Por que os preços variam tanto', [
+        'Na internet dá para encontrar “logo” por cinquenta reais e identidade visual por dezenas de milhares. Os dois extremos existem porque estão vendendo coisas diferentes. O que muda o preço não é o tamanho do desenho, e sim a quantidade de pensamento, de entregáveis e de responsabilidade envolvidos no projeto.',
+        'Na prática, cinco fatores explicam quase toda a diferença:',
+        `<ul>
+          <li class="t12"><b>Escopo:</b> um logo sozinho é muito diferente de um sistema completo, com cores, tipografia, grafismos, manual e aplicações.</li>
+          <li class="t12"><b>Estratégia:</b> pesquisa de mercado, análise de concorrentes e definição de posicionamento levam tempo, e são o que faz a marca funcionar de verdade.</li>
+          <li class="t12"><b>Aplicações:</b> desenhar fachada, embalagens, uniformes e peças para redes sociais é trabalho adicional ao desenho da marca.</li>
+          <li class="t12"><b>Experiência de quem faz:</b> um profissional com portfólio sólido erra menos, conduz melhor o processo e entrega algo que dura mais.</li>
+          <li class="t12"><b>Arquivos e direitos:</b> receber os arquivos abertos, em todos os formatos, com os direitos de uso transferidos para a sua empresa, faz parte do valor.</li>
+        </ul>`,
+      ]],
+      ['As faixas de preço mais comuns', [
+        'Para estúdios e designers independentes que atendem pequenos e médios negócios, os projetos costumam se encaixar em quatro faixas. São as mesmas que usamos na Quintão Design para começar a conversa com cada cliente:',
+        `<ul>
+          <li class="t12"><b>Até R$ 3.500:</b> logo com variações, paleta de cores, tipografia e um guia rápido de uso. Faz sentido para quem está começando e precisa sair do improviso com o pé direito.</li>
+          <li class="t12"><b>De R$ 3.500 a R$ 6.000:</b> identidade visual completa, com diagnóstico, manual de marca e as principais aplicações, como papelaria e redes sociais. É onde está a maior parte dos pequenos negócios.</li>
+          <li class="t12"><b>De R$ 6.000 a R$ 12.000:</b> estratégia de marca (posicionamento, público e tom de voz) somada a uma identidade completa e a aplicações mais amplas, como fachada, embalagens e uniformes.</li>
+          <li class="t12"><b>Acima de R$ 12.000:</b> reposicionamento de empresas já estabelecidas, marcas com várias linhas de produto, preparação para expansão ou franquia.</li>
+        </ul>`,
+        'Agências de grande porte trabalham com valores bem acima dessas faixas, porque envolvem equipes maiores e projetos mais longos. O importante é comparar propostas pelo que elas entregam, e não só pelo número final.',
+      ]],
+      ['O que deveria estar incluído', [
+        'Antes de comparar orçamentos, confira se cada proposta inclui o mínimo que uma identidade visual precisa ter para funcionar no dia a dia:',
+        `<ul>
+          <li class="t12">Logo principal e versões alternativas (horizontal, vertical, símbolo isolado, versão em uma cor).</li>
+          <li class="t12">Paleta de cores com os códigos para tela e para impressão.</li>
+          <li class="t12">Tipografia definida, com indicação de onde comprar ou baixar as fontes.</li>
+          <li class="t12">Manual de marca explicando como usar, e como não usar, cada elemento.</li>
+          <li class="t12">Arquivos finais organizados, em vetor e em imagem, prontos para gráfica e para redes sociais.</li>
+          <li class="t12">Transferência dos direitos de uso da identidade para a sua empresa.</li>
+        </ul>`,
+        'Se uma proposta não menciona esses itens, pergunte. Muitas vezes o preço mais baixo esconde a ausência justamente do que dá trabalho, como o manual e os arquivos abertos.',
+      ]],
+      ['O barato que sai caro', [
+        'Uma marca feita às pressas costuma cobrar a conta depois. Os problemas mais comuns são o logo que não funciona pequeno (no ícone do Instagram ou no bordado do uniforme), cores que mudam de uma gráfica para outra por falta de especificação e um visual tão genérico que o cliente não lembra de você.',
+        'Há ainda um risco menos óbvio: símbolos comprados em bancos de imagem podem estar sendo usados por outras empresas, o que dificulta proteger a sua marca. Na hora de refazer tudo, o negócio paga duas vezes e ainda perde o reconhecimento que tinha começado a construir.',
+      ]],
+      ['Como decidir quanto investir', [
+        'Em vez de começar pelo valor, comece pelas perguntas certas:',
+        `<ul>
+          <li class="t12"><b>Em que momento o negócio está?</b> Abrindo, crescendo ou se reposicionando? Cada fase pede um escopo diferente.</li>
+          <li class="t12"><b>Onde a marca vai aparecer?</b> Só no Instagram, ou também em fachada, embalagem, frota e uniformes?</li>
+          <li class="t12"><b>Quanto vale um cliente novo?</b> Se um único contrato paga o projeto, a marca deixa de ser custo e vira investimento.</li>
+          <li class="t12"><b>Por quanto tempo você quer usar essa marca?</b> Uma identidade bem construída acompanha a empresa por muitos anos.</li>
+        </ul>`,
+        'Com essas respostas, fica muito mais fácil enxergar qual faixa faz sentido, e evitar tanto o projeto curto demais quanto o projeto maior do que o negócio precisa agora.',
+      ]],
+      ['Como funciona na Quintão Design', [
+        'Cada projeto começa com uma conversa rápida para entender o negócio, o momento e onde a marca precisa funcionar. A partir disso, enviamos uma proposta com escopo, investimento, prazo e forma de pagamento. Um projeto de identidade visual costuma levar de 3 a 5 semanas, do diagnóstico à entrega.',
+        'Para ter uma ideia do que entra em projetos de faixas diferentes, veja os cases da <a href="/projetos/caires-engenharia.html">Caires Engenharia</a>, do <a href="/projetos/acougue-boi-gordo.html">Açougue Boi Gordo</a> e da <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>. Se quiser entender melhor cada entregável, leia também <a href="/insights/o-que-e-identidade-visual.html">o que é identidade visual e o que vem num projeto completo</a>.',
+      ]],
+    ],
+    faq: [
+      ['Quanto custa só um logo?', 'Um logo bem feito por um profissional costuma ficar na faixa de entrada, até cerca de R$ 3.500, com variações e arquivos finais. Abaixo disso, normalmente faltam pesquisa, variações ou arquivos adequados para uso profissional.'],
+      ['É possível dividir o pagamento?', 'Em geral, sim. É comum dividir o valor em etapas do projeto, como uma parte na aprovação e outra na entrega. Na Quintão Design, a forma de pagamento é combinada na proposta.'],
+      ['Quanto tempo leva um projeto de identidade visual?', 'Um projeto completo costuma levar de 3 a 5 semanas. Projetos com estratégia mais aprofundada ou muitas aplicações podem levar mais tempo; o cronograma é definido na proposta.'],
+      ['A marca fica sendo minha?', 'Deveria ficar. Ao final do projeto, os direitos de uso da identidade visual devem ser transferidos para a sua empresa, junto com todos os arquivos. Na Quintão Design, isso faz parte de todo projeto.'],
+    ],
+    closing: 'O valor certo é aquele que entrega uma marca à altura do que o seu negócio já é. <a href="/contato.html">Conte o seu momento</a> e montamos uma proposta sob medida.',
+  },
+  {
+    slug: 'o-que-e-identidade-visual', title: 'O que é identidade visual (e o que vem num projeto completo)',
+    excerpt: 'Logo, cores, tipografia, manual e aplicações: entenda cada parte e como elas trabalham juntas.',
+    date: '7 de dez. de 2026', read: '7 min de leitura', cat: 'Dicas de design', tags: ['Identidade visual', 'Branding', 'Manual de marca'],
+    image: 'images/garden-idiomas/07.webp', alt: 'Papelaria da Garden Idiomas com papel timbrado, envelope amarelo e cartões em verde',
+    intro: 'Identidade visual é o conjunto de elementos gráficos que faz uma marca ser reconhecida: logo, cores, tipografia, grafismos, estilo de imagem e as regras que unem tudo isso. Quando funciona, o cliente reconhece a empresa de longe, antes mesmo de ler o nome. Neste artigo, explicamos cada parte, a diferença entre termos que costumam ser confundidos e o que esperar de um projeto completo.',
+    sections: [
+      ['Logo, marca, identidade visual e branding: qual a diferença?', [
+        'Esses termos são usados como sinônimos, mas não são a mesma coisa. Entender a diferença ajuda a saber exatamente o que contratar.',
+        `<ul>
+          <li class="t12"><b>Logo:</b> o símbolo e/ou o nome desenhado que assina a empresa. É uma peça, não o sistema inteiro.</li>
+          <li class="t12"><b>Identidade visual:</b> o sistema completo de elementos visuais, com o logo no centro, mas também cores, letras, grafismos e regras de uso.</li>
+          <li class="t12"><b>Marca:</b> a percepção que as pessoas têm da sua empresa. Ela se forma com o visual, mas também com o atendimento, o produto e a reputação.</li>
+          <li class="t12"><b>Branding:</b> o trabalho de construir e gerir essa percepção ao longo do tempo, da estratégia à comunicação.</li>
+        </ul>`,
+        'Em resumo: a identidade visual é a parte visível da marca, e o branding é o que garante que essa parte visível diga a coisa certa.',
+      ]],
+      ['Os elementos de uma identidade visual', [
+        'Um sistema completo costuma reunir estes elementos:',
+        `<ul>
+          <li class="t12"><b>Logo e variações:</b> versão principal, horizontal, vertical, símbolo isolado e versões em uma cor, para funcionar do cartão de visita à fachada.</li>
+          <li class="t12"><b>Paleta de cores:</b> cores principais e de apoio, com códigos para tela (RGB/HEX) e impressão (CMYK/Pantone).</li>
+          <li class="t12"><b>Tipografia:</b> as fontes de títulos e de textos, que dão a voz visual da marca.</li>
+          <li class="t12"><b>Grafismos:</b> formas, padrões e texturas derivadas da marca, que deixam as peças reconhecíveis mesmo sem o logo.</li>
+          <li class="t12"><b>Estilo de imagem:</b> como devem ser as fotos e ilustrações: luz, enquadramento, cores, o que mostrar e o que evitar.</li>
+          <li class="t12"><b>Ícones e elementos de apoio:</b> peças menores que mantêm a coerência em sites, apresentações e sinalização.</li>
+        </ul>`,
+      ]],
+      ['Na prática: como os elementos trabalham juntos', [
+        'Um bom exemplo é a <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>: uma coroa sobre o bowl transforma o nome em imagem, e as ondas e cores quentes e frias criam um sistema que funciona na tampa da embalagem, no uniforme e no ícone do delivery.',
+        'Na <a href="/projetos/garden-idiomas.html">Garden Idiomas</a>, o grafismo das aspas em grande escala virou moldura para palavras e para os rostos dos alunos. E na <a href="/projetos/caires-engenharia.html">Caires Engenharia</a>, as barras diagonais do símbolo seguem legíveis tanto bordadas num colete quanto aplicadas numa fachada.',
+        'Em todos os casos, a força não está em um elemento isolado, e sim na combinação: é o sistema que faz o cliente reconhecer a marca em qualquer lugar.',
+      ]],
+      ['Manual de marca: o que é e por que importa', [
+        'O manual de marca é o documento que explica como usar a identidade: espaço mínimo ao redor do logo, tamanho mínimo, cores, combinações permitidas, usos proibidos e exemplos de aplicação.',
+        'Ele é o que mantém a marca consistente depois que o projeto termina, quando outras pessoas (a equipe, a gráfica, quem cuida das redes sociais) passam a produzir materiais. Falamos mais sobre isso em <a href="/insights/o-que-um-bom-manual-de-marca-resolve.html">o que um bom manual de marca resolve</a>.',
+      ]],
+      ['Aplicações: onde a marca precisa funcionar', [
+        'Uma identidade visual só prova o seu valor quando sai do arquivo e vai para o mundo. Por isso, um projeto completo inclui as aplicações mais importantes para o negócio, como:',
+        `<ul>
+          <li class="t12">Papelaria: cartão de visita, papel timbrado, proposta comercial.</li>
+          <li class="t12">Redes sociais: foto de perfil, modelos de post e de stories.</li>
+          <li class="t12">Ponto de venda: fachada, sinalização, cardápio, embalagens, sacolas.</li>
+          <li class="t12">Equipe e frota: uniformes, crachás, adesivos de veículos.</li>
+        </ul>`,
+        'A escolha depende de onde o seu cliente encontra a sua empresa. Um <a href="/projetos/acougue-boi-gordo.html">açougue de bairro</a> precisa de fachada e embalagem; uma empresa de engenharia precisa de proposta comercial, placa de obra e uniforme.',
+      ]],
+      ['Por que a estratégia vem antes do desenho', [
+        'Uma identidade visual bonita, mas sem estratégia, é só decoração. Antes de desenhar, é preciso saber para quem a marca fala, o que a diferencia dos concorrentes e como ela quer ser percebida. É isso que dá critério para cada escolha de cor, letra e forma.',
+        'Não por acaso, todo projeto da Quintão Design começa por um diagnóstico do negócio e do mercado. Explicamos o porquê em <a href="/insights/quando-estrategia-vem-antes-do-design.html">quando a estratégia vem antes do design</a>.',
+      ]],
+      ['Como saber se a sua identidade visual funciona', [
+        'Faça um teste rápido com estas perguntas:',
+        `<ul>
+          <li class="t12">O logo continua legível bem pequeno, como no ícone do Instagram?</li>
+          <li class="t12">As suas peças parecem da mesma empresa, mesmo feitas por pessoas diferentes?</li>
+          <li class="t12">A marca se diferencia dos concorrentes que ficam lado a lado com você?</li>
+          <li class="t12">O visual combina com o preço e a qualidade que você cobra?</li>
+        </ul>`,
+        'Se a resposta for “não” para duas ou mais, talvez seja hora de rever a marca. Veja também os <a href="/insights/rebranding-sinais-que-sua-marca-precisa-mudar.html">sinais de que um rebranding pode ser necessário</a>.',
+      ]],
+    ],
+    faq: [
+      ['Identidade visual e logo são a mesma coisa?', 'Não. O logo é uma das peças da identidade visual. A identidade é o sistema completo: logo, cores, tipografia, grafismos, estilo de imagem e as regras de uso de tudo isso.'],
+      ['O que vem num projeto completo de identidade visual?', 'Normalmente: diagnóstico, logo e variações, paleta de cores, tipografia, grafismos, manual de marca, aplicações principais (como papelaria e redes sociais) e os arquivos finais com os direitos de uso.'],
+      ['Quanto tempo dura uma identidade visual?', 'Uma identidade bem construída pode acompanhar a empresa por muitos anos, com pequenos ajustes ao longo do tempo. Marcas feitas sem estratégia costumam precisar ser refeitas bem antes.'],
+      ['Quanto custa uma identidade visual?', 'Depende do escopo. Explicamos as faixas mais comuns e o que entra em cada uma no artigo <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.'],
+    ],
+    closing: 'Uma identidade visual é o jeito mais rápido de o cliente entender quem você é. <a href="/contato.html">Vamos desenhar a sua?</a>',
+  },
+  {
+    slug: 'rebranding-sinais-que-sua-marca-precisa-mudar', title: 'Rebranding: 7 sinais de que sua marca precisa ser atualizada',
+    excerpt: 'Quando a marca fica menor do que o negócio, ela começa a custar clientes. Veja como identificar o momento certo.',
+    date: '7 de dez. de 2026', read: '6 min de leitura', cat: 'Dicas de design', tags: ['Rebranding', 'Branding', 'Posicionamento'],
+    image: 'images/caires/13.webp', alt: 'Fachada de concreto com o logo da Caires Engenharia em azul e verde',
+    intro: 'Toda empresa muda: cresce, muda de público, lança produtos, sobe de preço. A marca, muitas vezes, fica parada no tempo. Quando a distância entre o que o negócio entrega e o que a marca comunica fica grande demais, ela começa a atrapalhar, e o cliente escolhe o concorrente sem você nem saber por quê. Estes são os sinais mais comuns de que chegou a hora de um rebranding.',
+    sections: [
+      ['1. Você tem vergonha de entregar o cartão (ou mandar o perfil)', 'Se você hesita antes de mandar o link do Instagram ou prefere não deixar o cartão de visita, a marca já não representa o seu trabalho. Esse desconforto é um dos sinais mais honestos de que algo precisa mudar.'],
+      ['2. O negócio cresceu, mas a marca continua com cara de começo', 'O logo feito às pressas na abertura cumpriu o papel dele. Mas se hoje você disputa clientes maiores, cobra mais caro ou tem uma equipe, a marca precisa parecer do tamanho que a empresa é. Em mercados como engenharia, construção e serviços profissionais, essa diferença pesa diretamente na hora de fechar contratos.'],
+      ['3. Cada peça sai de um jeito', 'Cores que variam, fontes diferentes em cada post, logo esticado ou com outra cor no uniforme. Sem um sistema definido, cada pessoa decide de um jeito e a marca perde força. Consistência é o que faz o cliente reconhecer você, e reconhecimento é o que faz ele lembrar.'],
+      ['4. Você parece igual aos concorrentes', 'Coloque a sua marca ao lado das três principais concorrentes. Se trocar os nomes e ninguém perceber, você está competindo só por preço. Uma identidade com personalidade própria dá ao cliente um motivo para escolher você, e para indicar.'],
+      ['5. O público mudou', 'Talvez você tenha começado vendendo para um público e hoje atenda outro, com outras expectativas. Uma marca pensada para um perfil de cliente pode afastar o novo. O rebranding alinha a comunicação a quem você quer atrair agora.'],
+      ['6. A marca não funciona nos canais de hoje', 'Logos muito detalhados somem no ícone do aplicativo, na foto de perfil ou no avatar de um marketplace. Se a sua marca foi pensada só para papel, ela provavelmente sofre no digital, onde a maior parte das pessoas vai te conhecer primeiro.'],
+      ['7. Você mudou o que vende ou como vende', 'Novos serviços, nova faixa de preço, abertura de loja física, entrada no delivery, fusão de empresas. Mudanças de negócio desse tamanho costumam pedir uma marca que conte a nova história.'],
+      ['Rebranding não é jogar tudo fora', [
+        'Existe uma diferença entre atualizar e recomeçar. Em muitos casos, um <b>refresh</b> resolve: ajustar o desenho do logo, organizar a paleta, definir tipografia e criar um manual, mantendo o que o público já reconhece.',
+        'O <b>rebranding completo</b> faz sentido quando o problema é mais profundo: posicionamento errado, nome que limita o crescimento ou uma marca que comunica o oposto do que a empresa é. O diagnóstico é o que define qual dos dois caminhos é o certo para o seu caso.',
+      ]],
+      ['Como mudar sem perder os clientes que você já tem', [
+        'O medo mais comum de quem pensa em rebranding é confundir quem já é cliente. Alguns cuidados reduzem esse risco:',
+        `<ul>
+          <li class="t12"><b>Comece pelo diagnóstico:</b> entenda o que os clientes valorizam na marca atual e o que deve ser preservado.</li>
+          <li class="t12"><b>Mantenha pontes:</b> uma cor, uma forma ou o nome podem fazer a ligação entre a marca antiga e a nova.</li>
+          <li class="t12"><b>Conte a mudança:</b> explique para os clientes o porquê da nova marca. Uma mudança comunicada vira notícia boa.</li>
+          <li class="t12"><b>Troque tudo de uma vez, ou em fases planejadas:</b> marca nova convivendo com a antiga por meses passa a impressão de desorganização.</li>
+        </ul>`,
+      ]],
+      ['Por onde começar', [
+        'O primeiro passo é olhar a marca com distância: como ela aparece nos lugares onde o cliente decide (Instagram, Google, fachada, proposta) e como ela se compara aos concorrentes. Se reconheceu dois ou mais sinais desta lista, vale uma conversa.',
+        'Veja como pensamos marcas que precisavam parecer do tamanho do negócio nos projetos da <a href="/projetos/caires-engenharia.html">Caires Engenharia</a> e do <a href="/projetos/borogodo.html">Borogodó</a>.',
+      ]],
+    ],
+    faq: [
+      ['Qual a diferença entre rebranding e refresh de marca?', 'O refresh é uma atualização: ajusta o logo, organiza cores e tipografia e cria regras, mantendo a essência. O rebranding é uma mudança mais profunda, que pode envolver posicionamento, nome e todo o sistema visual.'],
+      ['Vou perder clientes se mudar a marca?', 'Não precisa. Com diagnóstico, elementos de transição e uma boa comunicação da mudança, o rebranding costuma fortalecer a relação com quem já é cliente e ajudar a atrair novos.'],
+      ['Quanto custa um rebranding?', 'Depende do escopo: um refresh custa menos que um reposicionamento completo. Veja as faixas mais comuns em <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.'],
+      ['Quanto tempo leva?', 'Um projeto de identidade visual costuma levar de 3 a 5 semanas. Rebrandings com estratégia mais aprofundada ou muitas aplicações podem levar mais, e a implantação nas peças do dia a dia é planejada à parte.'],
+    ],
+    closing: 'Se a sua marca ainda parece menor do que o seu negócio, <a href="/contato.html">vamos conversar sobre como mudar isso</a>.',
+  },
+  {
+    slug: 'designer-de-identidade-visual-no-rio-de-janeiro', title: 'Designer de identidade visual no Rio de Janeiro: como escolher',
+    excerpt: 'O que olhar no portfólio, as perguntas certas antes de contratar e os sinais de alerta.',
+    date: '7 de dez. de 2026', read: '6 min de leitura', cat: 'Dicas de design', tags: ['Identidade visual', 'Rio de Janeiro', 'Contratação'],
+    image: 'images/acougue-boi-gordo/16.webp', alt: 'Sacolas de papel kraft com o logo do Açougue Boi Gordo sobre fundo vermelho',
+    intro: 'Escolher quem vai criar a marca do seu negócio é uma decisão que você vai ver todos os dias, na fachada, no Instagram, no uniforme e na embalagem. Se a sua empresa está no Rio de Janeiro, contratar alguém daqui tem vantagens práticas. Mas, mais do que o endereço, o que importa é o processo de quem vai fazer o trabalho. Este guia ajuda a escolher com segurança.',
+    sections: [
+      ['Por que contratar um designer da sua cidade pode ajudar', [
+        'Projetos de identidade visual funcionam muito bem a distância, com reuniões por vídeo e apresentações online. Ainda assim, estar na mesma cidade traz vantagens concretas:',
+        `<ul>
+          <li class="t12"><b>Conhecer o público:</b> quem vive no Rio entende o jeito carioca de consumir, se comunicar e escolher, o que ajuda a acertar o tom da marca.</li>
+          <li class="t12"><b>Ver o ponto de venda:</b> para fachadas, lojas e restaurantes, visitar o local muda o resultado.</li>
+          <li class="t12"><b>Acompanhar a produção:</b> é mais fácil acompanhar provas de impressão, sinalização e materiais com fornecedores locais.</li>
+        </ul>`,
+      ]],
+      ['O que olhar no portfólio', [
+        'Um portfólio bonito é o mínimo. Para saber se o designer resolve o problema do seu negócio, observe:',
+        `<ul>
+          <li class="t12"><b>Processo, não só imagens:</b> o case explica qual era o problema, o que foi descoberto e por que as escolhas foram feitas?</li>
+          <li class="t12"><b>Variedade de estilos:</b> se todas as marcas parecem iguais, o estilo é do designer, e não dos clientes.</li>
+          <li class="t12"><b>Marcas aplicadas:</b> fachada, embalagem, uniforme e redes sociais mostram se a identidade funciona fora do arquivo.</li>
+          <li class="t12"><b>Setores parecidos com o seu:</b> não é obrigatório, mas ajuda a ver como o profissional lida com desafios próximos dos seus.</li>
+        </ul>`,
+        'Nos nossos <a href="/projetos.html">projetos</a>, por exemplo, cada case mostra o contexto, o problema real, o diagnóstico, o posicionamento e as aplicações. É esse tipo de raciocínio que você deve procurar.',
+      ]],
+      ['Perguntas para fazer antes de contratar', `<ul>
+          <li class="t12">Como funciona o processo, do primeiro contato à entrega?</li>
+          <li class="t12">Existe uma etapa de diagnóstico ou estratégia antes do desenho?</li>
+          <li class="t12">Quantas rodadas de ajuste estão incluídas em cada etapa?</li>
+          <li class="t12">O que exatamente vou receber no final, e em quais formatos?</li>
+          <li class="t12">Os direitos de uso da marca ficam com a minha empresa?</li>
+          <li class="t12">Qual é o prazo, e como é feito o pagamento?</li>
+        </ul>`],
+      ['Sinais de alerta', [
+        'Desconfie quando aparecer algum destes sinais:',
+        `<ul>
+          <li class="t12"><b>Prazo de poucos dias para uma identidade completa:</b> sem tempo para entender o negócio, o resultado tende a ser genérico.</li>
+          <li class="t12"><b>Nenhuma pergunta sobre o seu negócio:</b> quem não pergunta sobre público e concorrentes está desenhando no escuro.</li>
+          <li class="t12"><b>Sem proposta por escrito:</b> escopo, prazo, valores e direitos precisam estar claros antes de começar.</li>
+          <li class="t12"><b>Não entrega os arquivos finais:</b> a marca é sua; você deve receber os arquivos em vetor e os direitos de uso.</li>
+          <li class="t12"><b>Portfólio com marcas muito parecidas com outras famosas:</b> pode indicar uso de modelos prontos.</li>
+        </ul>`,
+      ]],
+      ['Designer independente, estúdio ou agência?', [
+        'Um <b>designer independente</b> costuma ter preço mais acessível e contato direto, mas pode ter menos capacidade para projetos grandes. Uma <b>agência</b> oferece equipe e serviços amplos, normalmente com investimento bem mais alto. Um <b>estúdio de branding</b> fica no meio: atendimento próximo de quem cria, com processo estruturado de estratégia e design.',
+        'A melhor escolha depende do tamanho do projeto. Para a maioria dos pequenos e médios negócios, o mais importante é falar diretamente com quem vai criar a marca.',
+      ]],
+      ['A Quintão Design', [
+        'A Quintão Design é um estúdio de branding baseado no Rio de Janeiro, fundado por Jhonattas Quintão, com mais de dez anos de experiência em identidade visual. Já criamos marcas para negócios de setores bem diferentes, como engenharia, alimentação, moda e educação.',
+        'Todo projeto começa por um diagnóstico do negócio e do mercado, passa pela estratégia e só então chega ao desenho, com aplicações pensadas para onde a marca vai viver. Conheça <a href="/sobre.html">o estúdio</a> e veja cases como a <a href="/projetos/garden-idiomas.html">Garden Idiomas</a> e a <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>.',
+      ]],
+    ],
+    faq: [
+      ['Preciso contratar um designer da minha cidade?', 'Não é obrigatório: identidade visual funciona bem a distância. Mas, para negócios com ponto físico, como lojas e restaurantes, estar na mesma cidade facilita visitas, fotos e o acompanhamento da produção.'],
+      ['Quanto cobra um designer de identidade visual no Rio de Janeiro?', 'Os valores variam conforme o escopo e a experiência. Explicamos as faixas mais comuns em <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.'],
+      ['O que deve estar no contrato?', 'Escopo detalhado, prazo, número de rodadas de ajuste, valores e forma de pagamento, lista de arquivos entregues e a transferência dos direitos de uso da marca.'],
+      ['Como começo um projeto com a Quintão Design?', 'Pelo <a href="/contato.html">formulário de contato</a> ou pelo WhatsApp. Primeiro entendemos o seu negócio; se fizer sentido para os dois lados, enviamos a proposta.'],
+    ],
+    closing: 'Uma boa marca começa por uma boa conversa. <a href="/contato.html">Conte o seu projeto</a> para a gente.',
+  },
   {
     slug: 'identidade-visual-vai-alem-do-logo', title: 'Identidade visual vai além do logo',
     excerpt: 'Por que uma marca forte é um sistema, e não apenas um símbolo bonito.',

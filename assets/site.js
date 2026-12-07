@@ -74,8 +74,9 @@ R.contact = () => {
 
 (R[PAGE] || (() => {}))();
 $$('.js-note').forEach(el => { el.innerHTML = NOTE; });
-if (WA_SHOW) { const fab = document.createElement('a'); fab.className = 'wa-fab'; fab.href = waLink(); fab.target = '_blank'; fab.rel = 'noopener'; fab.setAttribute('aria-label', 'Conversar no WhatsApp'); fab.innerHTML = WA_ICON; B.appendChild(fab);
-  const fabOn = () => fab.classList.toggle('on', scrollY > innerHeight * .6); addEventListener('scroll', fabOn, { passive: true }); fabOn(); }
+/* botões de WhatsApp: flutuante (sempre visível) e os marcados com .js-wa nas páginas */
+$$('.js-wa').forEach(a => { if (!WA_SHOW) return a.remove(); a.href = waLink(); a.target = '_blank'; a.rel = 'noopener'; a.insertAdjacentHTML('afterbegin', WA_ICON); });
+if (WA_SHOW) { const fab = document.createElement('a'); fab.className = 'wa-fab on'; fab.href = waLink(); fab.target = '_blank'; fab.rel = 'noopener'; fab.setAttribute('aria-label', 'Conversar no WhatsApp'); fab.innerHTML = WA_ICON; B.appendChild(fab); }
 
 /* imagens com data-src="images/..." nas páginas estáticas */
 $$('[data-src]').forEach(el => { el.src = A(el.dataset.src); });

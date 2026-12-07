@@ -106,6 +106,8 @@ for (const file of walk(OUT)) {
       author: { '@type': 'Person', '@id': BASE + '/#jhonattas', name: 'Jhonattas Quintão', url: BASE + '/sobre.html' },
       publisher: { '@type': 'Organization', '@id': BASE + '/#org', name: SITE.name, logo: { '@type': 'ImageObject', url: BASE + '/assets/icon.svg' } },
     }, crumbs(['Início', BASE + '/'], ['Insights', BASE + '/insights.html'], [p.title, url]));
+    const plain = s => s.replace(/<[^>]+>/g, '');
+    if (p.faq) ld.push({ '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
   } else if (page === 'about') {
     ld.push({ '@type': 'AboutPage', url, name: title, about: { '@id': BASE + '/#org' } }, ORG);
   } else if (page === 'contact') {

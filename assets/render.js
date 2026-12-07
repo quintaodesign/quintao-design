@@ -203,6 +203,10 @@ G.QRender = function (ROOT) {
   };
 
   /* ---------- artigo (insight) ---------- */
+  /* textos dos artigos: links internos escritos como href="/..." viram relativos à página;
+     uma seção pode ser um texto, ou uma lista de parágrafos e blocos HTML (<ul>...) */
+  const links = s => s.replace(/href="\//g, `href="${ROOT}`);
+  const body = t => (Array.isArray(t) ? t : [t]).map(x => x.startsWith('<') ? links(x) : `<p class="t12">${links(x)}</p>`).join('');
   const postMain = slug => {
     const p = POSTS.find(x => x.slug === slug);
     const rel = POSTS.filter(x => x.slug !== slug).slice(0, 2);
@@ -216,8 +220,9 @@ G.QRender = function (ROOT) {
       <p class="meta date hi">${p.date} · por Jhonattas Quintão</p>
       <div class="ptags hi">${p.tags.map(t => `<span class="t12">${t}</span>`).join('')}</div>
       <p class="lead rv">${p.intro}</p>
-      ${p.sections.map(([h, t]) => `<div class="rv"><h4>${h}</h4><p class="t12">${t}</p></div>`).join('')}
-      ${p.closing ? `<p class="closing rv">${p.closing}</p>` : ''}
+      ${p.sections.map(([h, t]) => `<div class="rv"><h2 class="h4">${h}</h2>${body(t)}</div>`).join('')}
+      ${p.faq ? `<div class="rv pfaq"><h2 class="h4">Perguntas frequentes</h2>${p.faq.map(([q, a]) => `<h3>${q}</h3><p class="t12">${links(a)}</p>`).join('')}</div>` : ''}
+      ${p.closing ? `<p class="closing rv">${links(p.closing)}</p>` : ''}
       <a class="btn rv" href="${U.contact}">${roll('Vamos conversar')}</a>
     </article>
   </section>
