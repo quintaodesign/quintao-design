@@ -71,7 +71,7 @@ window.CASES = [
       ],
     },
     positioning: {
-      statement: 'Poke sem cara de dieta.',
+      statement: 'O rei do balcão.',
       description: 'O Kingdom Poke é a opção leve que também é farta e divertida. Saudável, sem ser séria demais.',
       tone: ['Alegre', 'Acolhedor', 'Confiante'],
     },
@@ -103,7 +103,7 @@ window.CASES = [
       ],
     },
     positioning: {
-      statement: 'Onde a fala cresce.',
+      statement: 'Uma escola que cresce com o aluno.',
       description: 'A Garden é a escola que acompanha cada aluno no seu ritmo, de perto, e mostra o progresso ao longo do caminho.',
       tone: ['Próximo', 'Encorajador', 'Leve'],
     },
