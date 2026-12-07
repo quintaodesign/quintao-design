@@ -1,0 +1,17 @@
+{
+  "name": "quintao-design",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site da Quintão Design — branding e identidade visual",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
