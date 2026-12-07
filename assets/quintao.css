@@ -459,3 +459,16 @@ body.menu-open .hcta{opacity:0;visibility:hidden}
 .btn-go:hover .go{transform:none}
 .hcta.btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
 body.show-cta .hcta.btn-go{transition-delay:0s}
+
+/* hover do "Iniciar um projeto": continua branco; um brilho laranja passa por ele,
+   acende um reflexo vindo da esquerda (como nos cards de serviços), a borda fica laranja e a seta anda */
+.btn-go:hover{background:#fff;color:#0f0f0f;box-shadow:inset 0 0 0 1.5px var(--accent),0 6px 22px rgba(227,83,54,.28)}
+.btn-go::before{display:block;inset:0;left:0;right:0;border-radius:inherit;transform:none;background:radial-gradient(120% 160% at 0% 50%,rgba(227,83,54,.2),transparent 65%);opacity:0;transition:opacity .5s var(--ease)}
+.btn-go:hover::before{opacity:1;transform:none;border-radius:inherit}
+.btn-go:hover::after{opacity:1;animation:go-pass .75s var(--ease) 1}
+@keyframes go-pass{from{left:-60%}to{left:130%}}
+.btn-go .go{transition:transform .5s var(--ease)}
+.btn-go:hover .go{transform:translateX(4px)}
+.btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease)}
+.hcta.btn-go{transition:background-color .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease),max-width .7s var(--ease),padding .7s var(--ease),margin .7s var(--ease),opacity .5s ease,transform .7s var(--ease),visibility 0s .7s}
+body.show-cta .hcta.btn-go{transition-delay:0s}
