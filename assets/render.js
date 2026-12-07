@@ -235,7 +235,7 @@ G.QRender = function (ROOT) {
 
   /* listas que aparecem nas páginas fixas (id do elemento → HTML) */
   const lists = page => ({
-    home: { caseList: CASES.map(caseCard).join(''), homeBlog: POSTS.slice(0, 3).map((p, i) => postCard(p, i === 0 ? 'wide' : '')).join(''), testis: testimonialCards() },
+    home: { caseList: CASES.map(caseCard).join(''), homeBlog: POSTS.filter(p => p.home).concat(POSTS.filter(p => !p.home)).slice(0, 3).map((p, i) => postCard(p, i === 0 ? 'wide' : '')).join(''), testis: testimonialCards() },
     cases: { caseList: CASES.map(caseCard).join('') },
     blog: { blogGrid: POSTS.map(p => postCard(p)).join('') },
     about: { aboutCases: CASES.slice(0, 2).map(caseCard).join('') },
