@@ -180,7 +180,9 @@ document.addEventListener('mouseover', e => {
   cur.classList.toggle('view', !!e.target.closest('.case .card,.post'));
 });
 document.addEventListener('mouseleave', () => { mx = my = -100; });
-if (!LITE) (function loop() { cx += (mx - cx) * .22; cy += (my - cy) * .22; cur.style.transform = `translate3d(${cx - 8}px,${cy - 8}px,0)`; requestAnimationFrame(loop); })();
+// cursor segue o mouse quase colado (antes .22 dava sensação de atraso); ajuste independente da taxa de quadros
+let lastT = performance.now();
+if (!LITE) (function loop(t = performance.now()) { const k = 1 - Math.pow(1 - .6, Math.min(4, (t - lastT) / 16.7)); lastT = t; cx += (mx - cx) * k; cy += (my - cy) * k; cur.style.transform = `translate3d(${cx - 8}px,${cy - 8}px,0)`; requestAnimationFrame(loop); })();
 cur.innerHTML = '<span>Ver</span>';
 
 const mbtn = $('#mbtn');
