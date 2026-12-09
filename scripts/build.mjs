@@ -4,7 +4,7 @@
    - já entrega o conteúdo pronto (projetos, insights, listas, menu e rodapé) para o Google ler
    - adiciona canonical, Open Graph / Twitter (miniatura dos links) e dados estruturados (JSON-LD)
    Gera também: dist/og/*.jpg (miniaturas 1200x630), sitemap.xml e robots.txt.
-   Uso: npm run build  (endereço do site: variável SITE_URL, ou o domínio de produção da Vercel)
+   Uso: npm run build  (endereço do site: variável SITE_URL, ou https://www.quintaodesign.com.br)
    ========================================================= */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,9 +14,7 @@ import sharp from 'sharp';
 
 const SRC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(SRC, 'dist');
-const BASE = (process.env.SITE_URL
-  || (process.env.VERCEL_PROJECT_PRODUCTION_URL && 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL)
-  || 'https://quintao-design.vercel.app').replace(/\/+$/, '');
+const BASE = (process.env.SITE_URL || 'https://www.quintaodesign.com.br').replace(/\/+$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
 const SKIP = new Set(['dist', 'node_modules', 'scripts', '.git', '.github', '.vercel', '.claude', 'package.json', 'package-lock.json', 'vercel.json', 'README.md', '.gitignore']);
 
