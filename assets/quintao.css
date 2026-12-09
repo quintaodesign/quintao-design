@@ -553,3 +553,8 @@ nav{font-size:max(13px,calc(14*var(--u)))}
   :root{--u:min(1.15px, calc(1px + (100vw - 1600px) / 6400))}
   .hero{--u:min(calc(100vw / 1440), calc(100vh / 900), 1.15px, calc(1px + (100vw - 1600px) / 6400))}
 }
+
+/* hover: base acompanha o laranja p/ nao vazar fio branco na borda */
+.btn-go::after{transition:background-color 0s}
+.btn-go:hover::after{background:var(--accent);transition:background-color .2s .3s}
+
