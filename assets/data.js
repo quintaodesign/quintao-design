@@ -16,7 +16,7 @@ window.SITE = {
   whatsapp: '5521966723524',
   // Chave de acesso do Web3Forms (web3forms.com): com ela, o formulário manda os pedidos para o seu e-mail.
   // Ela é pública por natureza (fica no código do site); não é senha.
-  formKey: '',
+  formKey: '997fceba-ded4-42da-85b3-5cc5ff2afc3d',
 };
 
 /* ---------------- Projetos ---------------- */
