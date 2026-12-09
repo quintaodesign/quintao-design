@@ -558,3 +558,8 @@ nav{font-size:max(13px,calc(14*var(--u)))}
 .btn-go::after{transition:background-color 0s}
 .btn-go:hover::after{background:var(--accent);transition:background-color .2s .3s}
 
+
+/* hover: base e preenchimento passam por baixo do anel, sem emenda */
+.btn-go:hover::before,.btn-go:hover::after{inset:-2.5px}
+.hcta.btn-go:hover::before,.hcta.btn-go:hover::after{inset:0}
+
