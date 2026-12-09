@@ -50,7 +50,7 @@ const isoDate = d => { const m = d.match(/(\d{1,2}) de (\w{3})\.? de (\d{4})/); 
 const urlOf = rel => BASE + '/' + rel.replace(/\\/g, '/').replace(/(^|\/)index\.html$/, '$1');
 const ORG = {
   '@type': 'ProfessionalService', '@id': BASE + '/#org', name: SITE.name, url: BASE + '/', email: SITE.email,
-  logo: BASE + '/assets/icon.svg', image: BASE + '/og/default.jpg',
+  logo: BASE + '/assets/icon-600.png', image: BASE + '/og/default.jpg',
   description: 'Estúdio de branding: estratégia, identidade visual e presença digital para negócios que querem ser lembrados.',
   address: { '@type': 'PostalAddress', addressLocality: 'Rio de Janeiro', addressRegion: 'RJ', addressCountry: 'BR' },
   areaServed: 'BR', sameAs: [SITE.instagram, SITE.linkedin],
@@ -104,7 +104,7 @@ for (const file of walk(OUT)) {
       '@type': 'BlogPosting', headline: p.title, description: p.excerpt, url, mainEntityOfPage: url, image: BASE + '/assets/' + p.image,
       datePublished: isoDate(p.date), dateModified: isoDate(p.date), inLanguage: 'pt-BR', keywords: p.tags.join(', '),
       author: { '@type': 'Person', '@id': BASE + '/#jhonattas', name: 'Jhonattas Quintão', url: BASE + '/sobre.html' },
-      publisher: { '@type': 'Organization', '@id': BASE + '/#org', name: SITE.name, logo: { '@type': 'ImageObject', url: BASE + '/assets/icon.svg' } },
+      publisher: { '@type': 'Organization', '@id': BASE + '/#org', name: SITE.name, logo: { '@type': 'ImageObject', url: BASE + '/assets/icon-600.png' } },
     }, crumbs(['Início', BASE + '/'], ['Insights', BASE + '/insights.html'], [p.title, url]));
     const plain = s => s.replace(/<[^>]+>/g, '');
     if (p.faq) ld.push({ '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
