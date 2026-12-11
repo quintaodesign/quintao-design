@@ -563,6 +563,38 @@ nav{font-size:max(13px,calc(14*var(--u)))}
 .btn-go:hover::before,.btn-go:hover::after{inset:-2.5px}
 .hcta.btn-go:hover::before,.hcta.btn-go:hover::after{inset:0}
 
+/* ===== Ajustes de notebook e tablet (dez/2026) ===== */
+/* 1. topo: em telas baixas (1366x768, 1280x800, 1536x864) o título não encosta mais no menu */
+@media (min-width:1101px){.hero{--u:min(calc(100vw / 1440), calc(100vh / 980), 1px)}}
+@media (min-width:1601px){.hero{--u:min(calc(100vw / 1440), calc(100vh / 980), 1.15px, calc(1px + (100vw - 1600px) / 6400))}}
+@media (min-width:1101px) and (max-height:920px){#hero .hero-in{padding-bottom:calc(56*var(--u))}}
+/* 2. tablet/notebook pequeno: o topo cabe na tela, e o botão não fica abaixo da dobra */
+@media (min-width:761px) and (max-width:1100px){.hero{min-height:0}}
+@media (min-width:761px) and (max-width:1100px) and (orientation:landscape){
+  .hero h1.hero-h{font-size:min(9.4vw, 10.5vh)}
+  #hero .hero-mid{margin-top:26px}
+  #hero .hero-bot{margin-top:26px}
+  #hero .hero-cta{margin-top:20px}
+}
+/* 3. tablet: botão "Iniciar um projeto" do header volta a aparecer (o menu fica mais compacto) */
+@media (min-width:761px) and (max-width:1100px){
+  .hcta{display:inline-flex}
+  nav{gap:6px;font-size:13px}
+  nav .sl{margin:0}
+  body.show-cta .hcta{margin-left:14px;padding:0 12px;font-size:12px}
+  body.show-cta .hcta .go{display:none}
+}
+@media (min-width:761px) and (max-width:900px){nav .sl{display:none}nav{gap:14px}}
+/* 4. projetos: fotos e vídeos maiores no notebook (eram ~53% da largura) */
+@media (min-width:1101px){
+  .case .card{width:min(70vw, 1180px)}
+  .case .th{height:auto;aspect-ratio:770/403}
+}
+/* 5. seções "Marcas ...": parágrafo maior e com respiro */
+@media (min-width:1101px){
+  .reel p{width:max(440px, calc(480*var(--u)));font-size:max(16px, calc(17*var(--u)));line-height:1.55}
+}
+
 /* ===== Ajustes de celular (dez/2026) ===== */
 .wa-fab.away{opacity:0!important;transform:translateY(28px) scale(.5)!important;pointer-events:none!important}
 @media (max-width:1100px){
