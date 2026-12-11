@@ -85,7 +85,7 @@ for (const file of walk(OUT)) {
   let image = BASE + '/og/default.jpg', type = 'website', alt = 'Quintão Design — branding e identidade visual';
   const ld = [];
   if (page === 'home') {
-    ld.push(ORG, { '@type': 'WebSite', '@id': BASE + '/#site', url: BASE + '/', name: SITE.name, inLanguage: 'pt-BR', publisher: { '@id': BASE + '/#org' } });
+    ld.push(ORG, { '@type': 'WebSite', '@id': BASE + '/#site', url: BASE + '/', name: SITE.name, alternateName: ['Quintão', 'quintaodesign.com.br'], inLanguage: 'pt-BR', publisher: { '@id': BASE + '/#org' } });
     ld.push({ '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   } else if (page === 'case') {
     const c = CASES.find(x => x.slug === slug);
@@ -137,6 +137,8 @@ for (const file of walk(OUT)) {
     `<meta name="twitter:description" content="${esc(desc)}">`,
     `<meta name="twitter:image" content="${esc(image)}">`,
     `<link rel="apple-touch-icon" href="${BASE}/og/apple-touch-icon.png">`,
+    '<link rel="icon" href="/favicon.ico" sizes="48x48">',
+    '<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">',
     ...(ld.length ? [`<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>`] : []),
   ].join('\n');
   html = html.replace('</head>', meta + '\n</head>');
@@ -146,6 +148,19 @@ for (const file of walk(OUT)) {
 
 /* ícone para iPhone / atalhos (PNG a partir do SVG) */
 await sharp(Buffer.from(fs.readFileSync(asset('icon.svg')))).resize(180, 180, { fit: 'contain', background: '#0f0f0f' }).flatten({ background: '#0f0f0f' }).png().toFile(path.join(OG_DIR, 'apple-touch-icon.png'));
+
+/* favicon na raiz do site (o Google procura /favicon.ico e prefere tamanhos múltiplos de 48px) */
+const iconSvg = Buffer.from(fs.readFileSync(asset('icon.svg')));
+const iconPng = n => sharp(iconSvg, { density: 300 }).resize(n, n).png().toBuffer();
+fs.writeFileSync(path.join(OUT, 'favicon-192.png'), await iconPng(192));
+fs.writeFileSync(path.join(OUT, 'favicon-48.png'), await iconPng(48));
+{ // .ico com um PNG de 48x48 dentro
+  const png = await iconPng(48), head = Buffer.alloc(22);
+  head.writeUInt16LE(0, 0); head.writeUInt16LE(1, 2); head.writeUInt16LE(1, 4);
+  head.writeUInt8(48, 6); head.writeUInt8(48, 7); head.writeUInt16LE(1, 10); head.writeUInt16LE(32, 12);
+  head.writeUInt32LE(png.length, 14); head.writeUInt32LE(22, 18);
+  fs.writeFileSync(path.join(OUT, 'favicon.ico'), Buffer.concat([head, png]));
+}
 
 /* ---------- 6. sitemap + robots ---------- */
 sitemap.sort((a, b) => b.pri - a.pri || a.loc.localeCompare(b.loc));
