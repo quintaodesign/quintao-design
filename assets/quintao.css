@@ -581,6 +581,8 @@ nav{font-size:max(13px,calc(14*var(--u)))}
   #hero .hero-bot{margin-top:22px;width:100%}
   #hero .hero-cta{margin-top:28px}
   #hero .hero-cta .btn{height:50px;padding:0 24px;font-size:15px}
+  /* texto centralizado na altura da tela (descontando o header) */
+  #hero .hero-in{justify-content:center;padding-top:64px}
   #hero .hero-bg video{filter:blur(5px) saturate(1.05)}
   /* títulos de seção menores: a página fica mais curta */
   .h74.ttl{font-size:34px;line-height:1.12;letter-spacing:-1.2px;margin:44px auto 40px}
