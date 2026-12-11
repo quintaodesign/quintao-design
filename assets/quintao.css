@@ -571,9 +571,16 @@ nav{font-size:max(13px,calc(14*var(--u)))}
 }
 @media (max-width:760px){
   /* texto do topo maior e mais legível sobre o vídeo */
-  #hero .hero-desc{font-size:16px;line-height:1.5;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+  #hero .hero-desc{font-size:18px;line-height:1.45;max-width:none;width:100%;text-shadow:0 1px 12px rgba(0,0,0,.45)}
   #hero .hero-desc span{color:rgba(255,255,255,.82)}
-  #hero .hero-mid .svc{font-size:13px}
+  #hero .hero-mid .svc{font-size:14px;line-height:1.6}
+  /* título em 3 linhas, ocupando a largura toda */
+  .hero h1.hero-h{font-size:calc((100vw - 40px) / 7.4);line-height:1.02}
+  .hero h1.hero-h br{display:inline}
+  #hero .hero-mid{margin-top:26px;padding-top:22px}
+  #hero .hero-bot{margin-top:22px;width:100%}
+  #hero .hero-cta{margin-top:28px}
+  #hero .hero-cta .btn{height:50px;padding:0 24px;font-size:15px}
   #hero .hero-bg video{filter:blur(5px) saturate(1.05)}
   /* títulos de seção menores: a página fica mais curta */
   .h74.ttl{font-size:34px;line-height:1.12;letter-spacing:-1.2px;margin:44px auto 40px}
