@@ -78,6 +78,12 @@ $$('.js-note').forEach(el => { el.innerHTML = NOTE; });
 $$('.js-wa').forEach(a => { if (!WA_SHOW) return a.remove(); a.href = waLink(); a.target = '_blank'; a.rel = 'noopener'; a.insertAdjacentHTML('afterbegin', WA_ICON); });
 let waFab = null;
 if (WA_SHOW) { const fab = waFab = document.createElement('a'); fab.className = 'wa-fab'; fab.href = waLink(); fab.target = '_blank'; fab.rel = 'noopener'; fab.setAttribute('aria-label', 'Conversar no WhatsApp'); fab.innerHTML = WA_ICON; B.appendChild(fab); }
+// o botão flutuante some quando o rodapé ou o formulário estão na tela, para não cobrir nada
+if (waFab && 'IntersectionObserver' in window) {
+  const near = new Set();
+  const ioW = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? near.add(e.target) : near.delete(e.target)); waFab.classList.toggle('away', near.size > 0); });
+  $$('footer, .js-form').forEach(el => ioW.observe(el));
+}
 
 /* imagens com data-src="images/..." nas páginas estáticas */
 $$('[data-src]').forEach(el => { el.src = A(el.dataset.src); });
@@ -419,7 +425,9 @@ function ready() {
   if (location.hash) { const t = document.getElementById(location.hash.slice(1)); t && setTimeout(() => jumpTo(t), 50); }
 }
 const HERO_BG = 'images/caires.webp';
-const HERO_VIDEO = 'videos/showreel-v14-bento.mp4';
+// no celular/tablet usa a versão leve do vídeo (0,8 MB); sem vídeo só com 'reduzir movimento' ou economia de dados
+const HERO_VIDEO = innerWidth <= 1100 ? 'videos/showreel-v14-bento-mobile.mp4' : 'videos/showreel-v14-bento.mp4';
+const NO_VIDEO = matchMedia('(prefers-reduced-motion:reduce)').matches || !!(navigator.connection && navigator.connection.saveData);
 // abertura da home: só o logo se montando
 function intro() { introLogo(); }
 // versão clean: tela preta só com o logo se montando no centro; depois ele sobe até o header e corre para a esquerda abrindo o site
@@ -450,7 +458,7 @@ function introLogo() {
   }, 2100);
 }
 if (PAGE === 'home') {
-  $('#heroBg').innerHTML = `<img src="${A(HERO_BG)}" alt="">` + (HERO_VIDEO && !LITE ? `<video src="${A(HERO_VIDEO)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>` : '');
+  $('#heroBg').innerHTML = `<img src="${A(HERO_BG)}" alt="">` + (HERO_VIDEO && !NO_VIDEO ? `<video src="${A(HERO_VIDEO)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>` : '');
   if (location.hash || LITE) { $('#loader').remove(); scrollTo(0, 0); onScroll(); requestAnimationFrame(ready); }
   else { scrollTo(0, 0); onScroll(); (document.fonts ? document.fonts.ready : Promise.resolve()).then(intro); }
 } else {

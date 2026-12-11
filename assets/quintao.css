@@ -563,3 +563,26 @@ nav{font-size:max(13px,calc(14*var(--u)))}
 .btn-go:hover::before,.btn-go:hover::after{inset:-2.5px}
 .hcta.btn-go:hover::before,.hcta.btn-go:hover::after{inset:0}
 
+/* ===== Ajustes de celular (dez/2026) ===== */
+.wa-fab.away{opacity:0!important;transform:translateY(28px) scale(.5)!important;pointer-events:none!important}
+@media (max-width:1100px){
+  /* campos com 16px: o iPhone não dá zoom ao tocar */
+  .fld input,.fld textarea,.fld select{font-size:16px}
+}
+@media (max-width:760px){
+  /* texto do topo maior e mais legível sobre o vídeo */
+  #hero .hero-desc{font-size:16px;line-height:1.5;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+  #hero .hero-desc span{color:rgba(255,255,255,.82)}
+  #hero .hero-mid .svc{font-size:13px}
+  #hero .hero-bg video{filter:blur(5px) saturate(1.05)}
+  /* títulos de seção menores: a página fica mais curta */
+  .h74.ttl{font-size:34px;line-height:1.12;letter-spacing:-1.2px;margin:44px auto 40px}
+  .pc .art{height:150px}
+  /* links do rodapé com área de toque maior */
+  .fcols ul{gap:4px}
+  .fcols a{display:inline-block;padding:10px 0}
+  /* botão do topo entra sem passar por cima do MENU */
+  .hcta{transform:scale(.92);transform-origin:right center;margin-right:14px}
+  body.show-cta .hcta{margin-right:14px}
+}
+
