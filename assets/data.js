@@ -191,7 +191,7 @@ window.POSTS = [
     slug: 'quanto-custa-uma-identidade-visual', title: 'Quanto custa uma identidade visual em 2026?',
     excerpt: 'Faixas de preço, o que entra em cada uma e como decidir quanto investir na marca do seu negócio.',
     date: '7 de dez. de 2026', read: '7 min de leitura', cat: 'Dicas de design', tags: ['Identidade visual', 'Investimento', 'Branding'],
-    image: 'images/kingdom-poke/07.webp', alt: 'Papel de embalagem estampado da Kingdom Poke ao lado de um corte de salmão fresco',
+    image: 'images/blog/quanto-custa-uma-identidade-visual.webp', alt: 'Etiqueta de preço de mármore branco pendurada por um cordão terracota sobre fundo creme',
     intro: 'É a primeira pergunta de quase todo mundo que pensa em criar ou renovar a marca, e a resposta honesta é: depende. Mas depende de coisas bem concretas. Neste guia, explicamos o que faz o preço de uma identidade visual variar, quais são as faixas mais comuns para pequenos e médios negócios e como decidir quanto faz sentido investir no momento da sua empresa.',
     sections: [
       ['Por que os preços variam tanto', [
@@ -258,7 +258,7 @@ window.POSTS = [
     slug: 'o-que-e-identidade-visual', title: 'O que é identidade visual (e o que vem num projeto completo)',
     excerpt: 'Logo, cores, tipografia, manual e aplicações: entenda cada parte e como elas trabalham juntas.',
     date: '7 de dez. de 2026', read: '7 min de leitura', cat: 'Dicas de design', tags: ['Identidade visual', 'Branding', 'Manual de marca'],
-    image: 'images/garden-idiomas/07.webp', alt: 'Papelaria da Garden Idiomas com papel timbrado, envelope amarelo e cartões em verde',
+    image: 'images/blog/o-que-e-identidade-visual.webp', alt: 'Torre equilibrada com envelope, cartão, bloco terracota, bloco preto e uma esfera, sobre fundo cinza-esverdeado',
     intro: 'Identidade visual é o conjunto de elementos gráficos que faz uma marca ser reconhecida: logo, cores, tipografia, grafismos, estilo de imagem e as regras que unem tudo isso. Quando funciona, o cliente reconhece a empresa de longe, antes mesmo de ler o nome. Neste artigo, explicamos cada parte, a diferença entre termos que costumam ser confundidos e o que esperar de um projeto completo.',
     sections: [
       ['Logo, marca, identidade visual e branding: qual a diferença?', [
@@ -328,7 +328,7 @@ window.POSTS = [
     slug: 'rebranding-sinais-que-sua-marca-precisa-mudar', title: 'Rebranding: 7 sinais de que sua marca precisa ser atualizada',
     excerpt: 'Quando a marca fica menor do que o negócio, ela começa a custar clientes. Veja como identificar o momento certo.',
     date: '7 de dez. de 2026', read: '6 min de leitura', cat: 'Dicas de design', tags: ['Rebranding', 'Branding', 'Posicionamento'],
-    image: 'images/caires/13.webp', alt: 'Fachada de concreto com o logo da Caires Engenharia em azul e verde',
+    image: 'images/blog/rebranding-sinais-que-sua-marca-precisa-mudar.webp', alt: 'Vaso de cerâmica cinza e gasto, mergulhado pela metade em tinta terracota brilhante, sobre fundo preto',
     intro: 'Toda empresa muda: cresce, muda de público, lança produtos, sobe de preço. A marca, muitas vezes, fica parada no tempo. Quando a distância entre o que o negócio entrega e o que a marca comunica fica grande demais, ela começa a atrapalhar, e o cliente escolhe o concorrente sem você nem saber por quê. Estes são os sinais mais comuns de que chegou a hora de um rebranding.',
     sections: [
       ['1. Você tem vergonha de entregar o cartão (ou mandar o perfil)', 'Se você hesita antes de mandar o link do Instagram ou prefere não deixar o cartão de visita, a marca já não representa o seu trabalho. Esse desconforto é um dos sinais mais honestos de que algo precisa mudar.'],
@@ -368,7 +368,7 @@ window.POSTS = [
     slug: 'designer-de-identidade-visual-no-rio-de-janeiro', title: 'Designer de identidade visual no Rio de Janeiro: como escolher',
     excerpt: 'O que olhar no portfólio, as perguntas certas antes de contratar e os sinais de alerta.',
     date: '7 de dez. de 2026', read: '6 min de leitura', cat: 'Dicas de design', tags: ['Identidade visual', 'Rio de Janeiro', 'Contratação'],
-    image: 'images/acougue-boi-gordo/16.webp', alt: 'Sacolas de papel kraft com o logo do Açougue Boi Gordo sobre fundo vermelho',
+    image: 'images/blog/designer-de-identidade-visual-no-rio-de-janeiro.webp', alt: 'Escultura do Pão de Açúcar em argila terracota sobre pedestal branco, com fundo azul-céu',
     intro: 'Escolher quem vai criar a marca do seu negócio é uma decisão que você vai ver todos os dias, na fachada, no Instagram, no uniforme e na embalagem. Se a sua empresa está no Rio de Janeiro, contratar alguém daqui tem vantagens práticas. Mas, mais do que o endereço, o que importa é o processo de quem vai fazer o trabalho. Este guia ajuda a escolher com segurança.',
     sections: [
       ['Por que contratar um designer da sua cidade pode ajudar', [
@@ -428,7 +428,7 @@ window.POSTS = [
     slug: 'identidade-visual-vai-alem-do-logo', title: 'Identidade visual vai além do logo',
     excerpt: 'Por que uma marca forte é um sistema, e não apenas um símbolo bonito.',
     date: '15 de jun. de 2025', read: '4 min de leitura', cat: 'Dicas de design', tags: ['Branding', 'Identidade visual'], home: true,
-    image: 'images/insight-featured.webp', alt: 'Mão desenhando um fluxograma a lápis sobre papel branco',
+    image: 'images/blog/identidade-visual-vai-alem-do-logo.webp', alt: 'Cubo de vidro com água e um iceberg: só a ponta branca fica acima da água, a maior parte terracota fica submersa',
     intro: 'Quando alguém nos procura pedindo um logo, quase sempre quer outra coisa. Quer ser reconhecido, passar mais confiança e ser escolhido com mais facilidade. O logo ajuda nisso, mas sozinho resolve pouco.',
     sections: [
       ['O logo é só uma peça', [
@@ -464,7 +464,7 @@ window.POSTS = [
     slug: 'quando-estrategia-vem-antes-do-design', title: 'Quando a estratégia vem antes do design',
     excerpt: 'Por que responder às perguntas certas antes de desenhar evita retrabalho.',
     date: '8 de jun. de 2025', read: '4 min de leitura', cat: 'Dicas de design', tags: ['Estratégia', 'Posicionamento'], home: true,
-    image: 'images/insight-estrategia.webp', alt: 'Papelaria com formas geométricas em vermelho, preto e cinza',
+    image: 'images/blog/quando-estrategia-vem-antes-do-design.webp', alt: 'Labirinto esculpido em gesso creme com uma bolinha terracota na saída',
     intro: 'Muita gente começa um projeto de marca pensando nas cores e no símbolo. É natural, é a parte que se vê. Mas desenhar sem saber para quem a marca fala é como escolher a roupa antes de saber qual é o evento.',
     sections: [
       ['As perguntas que vêm primeiro', [
@@ -500,7 +500,7 @@ window.POSTS = [
     slug: 'como-o-design-ajuda-negocio-local-a-ser-lembrado', title: 'Como o design ajuda um negócio local a ser lembrado',
     excerpt: 'Primeira impressão, personalidade e constância para se destacar no bairro.',
     date: '11 de mai. de 2025', read: '4 min de leitura', cat: 'Dicas de design', tags: ['Design', 'Mercado'], home: true,
-    image: 'images/insight-local.webp', alt: 'Fachada de pequena loja com toldo branco e sacolas no balcão',
+    image: 'images/blog/como-o-design-ajuda-negocio-local-a-ser-lembrado.webp', alt: 'Miniatura de uma lojinha de bairro com toldo terracota e vitrine iluminada, sobre pedestal e fundo amarelo',
     intro: 'Restaurante, açougue, salão, loja de bairro. Todo dia esses negócios disputam a atenção de quem passa na rua ou rola o feed, muitas vezes contra vizinhos que vendem quase a mesma coisa. O que faz alguém entrar em um e não no outro?',
     sections: [
       ['A primeira impressão vem antes do produto', [
@@ -536,7 +536,7 @@ window.POSTS = [
     slug: 'o-que-um-bom-manual-de-marca-resolve', title: 'O que um bom manual de marca resolve',
     excerpt: 'Regras claras para manter a identidade coerente depois da entrega.',
     date: '1 de mai. de 2025', read: '4 min de leitura', cat: 'Dicas de design', tags: ['Branding', 'Processo'], home: true,
-    image: 'images/insight-manual.webp', alt: 'Manual de marca aberto mostrando paleta de cores e tipografia',
+    image: 'images/blog/o-que-um-bom-manual-de-marca-resolve.webp', alt: 'Livro aberto em leque com as páginas em degradê de creme, terracota e preto',
     intro: 'A marca ficou pronta e todo mundo gostou. Seis meses depois, o logo aparece esticado num banner, o verde mudou de tom no uniforme e cada post usa uma fonte. Isso acontece muito, e quase sempre pelo mesmo motivo: ninguém deixou as regras por escrito.',
     sections: [
       ['Para que serve o manual', [
