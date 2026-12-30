@@ -201,7 +201,7 @@ blockquote{margin-top:30px;font:italic 400 clamp(21px,2vw,26px)/1.3 var(--serif)
 .fld label{display:block;font:500 13px/1.3 "Inter";color:var(--w60);margin-bottom:6px}
 .fld input,.fld select{width:100%;min-height:48px;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.3);color:#fff;font:500 16px/1.4 var(--sans);padding:10px 0;border-radius:0;transition:border-color .4s}
 .fld select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:24px;background:linear-gradient(45deg,transparent 50%,#fff 50%) calc(100% - 10px) 52%/5px 5px no-repeat,linear-gradient(-45deg,transparent 50%,#fff 50%) calc(100% - 5px) 52%/5px 5px no-repeat}
-.fld select option{color:#000}
+.fld select option{background-color:#fff;color:#111}
 .fld input::placeholder{color:rgba(255,255,255,.35)}
 .fld input:focus,.fld select:focus{outline:none;border-bottom-color:var(--accent)}
 .fld.bad input,.fld.bad select{border-bottom-color:var(--accent)}
@@ -337,6 +337,20 @@ footer .qlogo{width:clamp(200px,24vw,320px)}
   .bgm::before{background:radial-gradient(95% 78% at 54% 46%,#fff 30%,#ffdcc2 48%,#f6a585 64%,#dd6a52 80%,#b0403a 100%)}
   .bgm::after{background:linear-gradient(#a8452f 0,#d9805a 12%,#ffdcc4 26%,#fff 36%,#fff 56%,#ffd0b4 66%,#ea8a6c 77%,#b8463a 88%,#6e2626 100%)}
   .hero-tx{margin-top:-26px}
+}
+.fld input:autofill{-webkit-text-fill-color:#fff;caret-color:#fff;transition:background-color 99999s 0s,border-color .4s}
+.fld input:-webkit-autofill{-webkit-text-fill-color:#fff;caret-color:#fff;transition:background-color 99999s 0s,border-color .4s}
+@supports (appearance:base-select){
+  .fld select,.fld select::picker(select){appearance:base-select}
+  .fld select{display:flex;align-items:center}
+  .fld select::picker-icon{display:none}
+  .fld select::picker(select){margin-top:8px;padding:6px;background:#1c1c1c;border:1px solid rgba(255,255,255,.16);border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.55);max-height:min(420px,60vh);overflow:auto}
+  .fld select option{background-color:transparent;color:#fff;padding:12px 14px;border-radius:9px;font:500 16px/1.3 var(--sans);cursor:pointer}
+  .fld select option:hover,.fld select option:focus-visible{background-color:#b93a20;color:#fff;outline:none}
+  .fld select option:checked{background-color:rgba(255,255,255,.08)}
+  .fld select option:checked:is(:hover,:focus-visible){background-color:#b93a20}
+  .fld select option::checkmark{display:none}
+  .fld select option[value=""]{display:none}
 }
 </style>
 </head>
