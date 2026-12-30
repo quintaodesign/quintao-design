@@ -39,7 +39,7 @@ async function ogDefault() {
   const bg = await sharp(asset('images/caires.webp')).resize(1200, 630, { fit: 'cover' }).blur(8).modulate({ brightness: 0.22 }).toBuffer();
   await sharp(bg).composite([{ input: Buffer.from(LOGO_W), gravity: 'center' }]).jpeg({ quality: 85, mozjpeg: true }).toFile(path.join(OG_DIR, 'default.jpg'));
 }
-await Promise.all([ogDefault(), ...CASES.map(c => ogFrom(c.cover, 'projeto-' + c.slug)), ...POSTS.map(p => ogFrom(p.image, 'insight-' + p.slug))]);
+await Promise.all([ogDefault(), sharp(path.join(SRC, 'restaurantes/images/kingdom-poke/06.webp')).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 82, mozjpeg: true }).toFile(path.join(OG_DIR, 'restaurantes.jpg')), ...CASES.map(c => ogFrom(c.cover, 'projeto-' + c.slug)), ...POSTS.map(p => ogFrom(p.image, 'insight-' + p.slug))]);
 
 /* ---------- 4. ajuda ---------- */
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -58,7 +58,7 @@ const ORG = {
 const crumbs = (...items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url })) });
 
 /* ---------- 5. processa cada página ---------- */
-const NOINDEX = new Set(['obrigado.html', '404.html']);
+const NOINDEX = new Set(['obrigado.html', '404.html', 'restaurantes/index.html']); // restaurantes: oferta por tempo limitado, fora do Google
 const sitemap = [];
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []);
 
@@ -106,6 +106,8 @@ for (const file of walk(OUT)) {
     }, crumbs(['Início', BASE + '/'], ['Insights', BASE + '/insights.html'], [p.title, url]));
     const plain = s => s.replace(/<[^>]+>/g, '');
     if (p.faq) ld.push({ '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
+  } else if (page === 'oferta') {
+    image = BASE + '/og/restaurantes.jpg'; alt = 'Poke na embalagem criada para a Kingdom Poke';
   } else if (page === 'about') {
     ld.push({ '@type': 'AboutPage', url, name: title, about: { '@id': BASE + '/#org' } }, ORG);
   } else if (page === 'contact') {
