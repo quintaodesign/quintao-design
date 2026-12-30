@@ -352,6 +352,8 @@ footer .qlogo{width:clamp(200px,24vw,320px)}
   .fld select option::checkmark{display:none}
   .fld select option[value=""]{display:none}
 }
+.sent{margin-top:16px;font-size:15px;line-height:1.5;color:rgba(255,255,255,.85)}
+.sent a{display:inline-block;padding:6px 0;color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px}
 </style>
 </head>
 <body data-page="oferta">
@@ -437,14 +439,9 @@ footer .qlogo{width:clamp(200px,24vw,320px)}
       <div class="fld"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required aria-describedby="e-nome"><p class="err" id="e-nome"></p></div>
       <div class="fld"><label for="f-tipo">Tipo de negócio</label><select id="f-tipo" name="tipo" required aria-describedby="e-tipo"><option value="">Selecione</option><option>Restaurante</option><option>Delivery / dark kitchen</option><option>Hamburgueria</option><option>Poke / japonês</option><option>Açougue / empório</option><option>Padaria / cafeteria</option><option>Confeitaria / doces</option><option>Marca de comida embalada</option><option>Outro</option></select><p class="err" id="e-tipo"></p></div>
       <button class="btn btn-go" type="submit"><span class="roll"><span>Chamar no WhatsApp</span><span aria-hidden="true">Chamar no WhatsApp</span></span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg><i class="fx" aria-hidden="true"></i></button>
-      <p class="priv">Seus dados são usados só para responder você.</p>
+      <p class="priv" id="priv">Seus dados são usados só para responder você.</p>
+      <div role="status"><p class="sent" id="done" hidden>Abrindo o WhatsApp com a sua mensagem. Não abriu? <a id="waNow" href="https://wa.me/" target="_blank" rel="noopener">Toque aqui</a></p></div>
     </form>
-    <div id="done" hidden>
-      <h3 tabindex="-1" id="doneh">Falta só <em>enviar</em></h3>
-      <p>Sua mensagem está pronta. Toque no botão para mandar pelo WhatsApp.</p>
-      <a class="btn wa" id="waNow" href="https://wa.me/" target="_blank" rel="noopener" style="margin-top:22px"><svg aria-hidden="true"><use href="#wa"/></svg><span class="roll"><span>Enviar pelo WhatsApp</span><span aria-hidden="true">Enviar pelo WhatsApp</span></span></a>
-      <button class="back" type="button" id="edit">Corrigir meus dados</button>
-    </div>
       </div>
     </div>
   </div>
@@ -525,14 +522,13 @@ document.querySelectorAll('.qa button').forEach(b => b.addEventListener('click',
 /* pacote escolhido */
 let pkg = '';
 const setPkg = n => { pkg = n; $('#ft').innerHTML = n ? 'Quero um <em>projeto maior</em>' : 'Quero o pacote <em>Presença</em>'; };
-const showForm = () => { $('#done').hidden = true; $('#lead').hidden = false; };
+const sent = on => { $('#done').hidden = !on; $('#priv').hidden = on; };
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href="#contato"]'); if (!a) return;
-  showForm();
+  sent(false);
   setPkg(a.dataset.pkg || '');
   setTimeout(() => $('#f-nome').focus({preventScroll:true}), 600);
 });
-$('#edit').addEventListener('click', () => { showForm(); $('#f-nome').focus(); });
 
 /* validação e envio */
 const RULES = {
@@ -540,7 +536,7 @@ const RULES = {
   'f-tipo': v => v ? '' : 'Escolha uma opção.',
 };
 const mark = (el, msg) => { const f = el.closest('.fld'); f.classList.toggle('bad', !!msg); f.querySelector('.err').textContent = msg; el.setAttribute('aria-invalid', !!msg); };
-Object.keys(RULES).forEach(id => $('#'+id).addEventListener('input', e => mark(e.target, '')));
+Object.keys(RULES).forEach(id => $('#'+id).addEventListener('input', e => { mark(e.target, ''); sent(false); }));
 
 $('#lead').addEventListener('submit', e => {
   e.preventDefault();
@@ -550,7 +546,7 @@ $('#lead').addEventListener('submit', e => {
   let utm = ''; try { utm = new URLSearchParams(location.search).get('utm_campaign') || ''; } catch(x) {}
   const msg = [pkg ? 'Oi! Quero falar sobre um projeto maior.' : 'Oi! Quero o pacote Presença por R$ 3.500.','',`Nome: ${$('#f-nome').value.trim()}`,`Negócio: ${$('#f-tipo').value}`, utm && `Campanha: ${utm}`].filter((l,i) => l || i === 1).join('\n');
   $('#waNow').href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-  $('#lead').hidden = true; $('#done').hidden = false; $('#doneh').focus({preventScroll:true});
+  sent(true); $('#waNow').click();
 });
 
 /* topo sólido ao rolar + revelar seções */
