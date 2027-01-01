@@ -9,9 +9,14 @@ const PORT = +process.env.PORT || 4173;
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.mp4': 'video/mp4', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8' };
 
 http.createServer((req, res) => {
-  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (p.endsWith('/')) p += 'index.html';
+  const u = new URL(req.url, 'http://x');
+  let p = decodeURIComponent(u.pathname);
+  // igual à Vercel (cleanUrls): /contato.html → /contato, /index.html → /
+  const clean = p.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/(.)\/$/, '$1');
+  if (clean !== p) { res.writeHead(308, { Location: clean + u.search }); return res.end(); }
+  const isFile = x => fs.existsSync(x) && fs.statSync(x).isFile();
   let f = path.join(DIR, path.normalize(p));
+  if (f.startsWith(DIR) && !isFile(f)) f = [f + '.html', path.join(f, 'index.html')].find(isFile) || f;
   if (!f.startsWith(DIR) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404, { 'Content-Type': TYPES['.html'] }); return fs.createReadStream(path.join(DIR, '404.html')).pipe(res); }
   const size = fs.statSync(f).size, type = TYPES[path.extname(f)] || 'application/octet-stream', range = req.headers.range;
   if (range) { // vídeos precisam de "range" para tocar

@@ -9,17 +9,18 @@ G.QRender = function (ROOT) {
   const { SITE, CASES, POSTS, TESTIMONIALS } = G;
   const A = p => ROOT + 'assets/' + p;
   const U = {
-    home: ROOT + 'index.html', cases: ROOT + 'projetos.html', services: ROOT + 'index.html#servicos',
-    about: ROOT + 'sobre.html', blog: ROOT + 'insights.html', contact: ROOT + 'contato.html', thanks: ROOT + 'obrigado.html', nf: ROOT + '404.html',
-    privacy: ROOT + 'legal/privacidade.html', terms: ROOT + 'legal/termos.html',
-    case: s => ROOT + 'projetos/' + s + '.html', post: s => ROOT + 'insights/' + s + '.html',
+    // endereços sem .html (a Vercel resolve com cleanUrls; no computador, scripts/serve.mjs)
+    home: '/', cases: '/projetos', services: '/#servicos',
+    about: '/sobre', blog: '/insights', contact: '/contato', thanks: '/obrigado', nf: '/404',
+    privacy: '/legal/privacidade', terms: '/legal/termos',
+    case: s => '/projetos/' + s, post: s => '/insights/' + s,
   };
   /* WhatsApp: SITE.whatsapp em data.js liga os botões; vazio = botões escondidos */
   const WA = (SITE.whatsapp || '').replace(/\D/g, '');
   const WA_SHOW = !!WA;
   const waLink = (msg = 'Olá! Vim pelo site da Quintão Design e quero conversar sobre a minha marca.') => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
   const WA_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.1c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.23.54.77 1.88.84 2.01.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.35-.41.47-.14.14-.28.28-.12.55.16.27.7 1.16 1.51 1.88 1.04.93 1.91 1.21 2.18 1.35.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></svg>`;
-  const NOTE = SITE.formKey ? 'Respondemos em até <b>2 dias úteis.</b>' : WA ? 'Seus dados seguem pelo WhatsApp e <b>o atendimento começa na hora.</b>' : 'Respondemos em até <b>2 dias úteis.</b>';
+  const NOTE = SITE.formKey ? 'Respondemos em até <b>24h úteis.</b>' : WA ? 'Seus dados seguem pelo WhatsApp e <b>o atendimento começa na hora.</b>' : 'Respondemos em até <b>24h úteis.</b>';
   const roll = t => `<span class="roll"><span>${t}</span><span>${t}</span></span>`;
   const br = t => t.replace(/\n/g, '<br>');
   const isVid = p => /\.mp4$/.test(p);

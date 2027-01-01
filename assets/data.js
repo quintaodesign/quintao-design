@@ -243,7 +243,7 @@ window.POSTS = [
       ]],
       ['Como funciona na Quintão Design', [
         'Cada projeto começa com uma conversa rápida para entender o negócio, o momento e onde a marca precisa funcionar. A partir disso, enviamos uma proposta com escopo, investimento, prazo e forma de pagamento. Um projeto de identidade visual costuma levar de 3 a 5 semanas, do diagnóstico à entrega.',
-        'Para ter uma ideia do que entra em projetos de faixas diferentes, veja os cases da <a href="/projetos/caires-engenharia.html">Caires Engenharia</a>, do <a href="/projetos/acougue-boi-gordo.html">Açougue Boi Gordo</a> e da <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>. Se quiser entender melhor cada entregável, leia também <a href="/insights/o-que-e-identidade-visual.html">o que é identidade visual e o que vem num projeto completo</a>.',
+        'Para ter uma ideia do que entra em projetos de faixas diferentes, veja os cases da <a href="/projetos/caires-engenharia">Caires Engenharia</a>, do <a href="/projetos/acougue-boi-gordo">Açougue Boi Gordo</a> e da <a href="/projetos/kingdom-poke">Kingdom Poke</a>. Se quiser entender melhor cada entregável, leia também <a href="/insights/o-que-e-identidade-visual">o que é identidade visual e o que vem num projeto completo</a>.',
       ]],
     ],
     faq: [
@@ -252,7 +252,7 @@ window.POSTS = [
       ['Quanto tempo leva um projeto de identidade visual?', 'Um projeto completo costuma levar de 3 a 5 semanas. Projetos com estratégia mais aprofundada ou muitas aplicações podem levar mais tempo; o cronograma é definido na proposta.'],
       ['A marca fica sendo minha?', 'Deveria ficar. Ao final do projeto, os direitos de uso da identidade visual devem ser transferidos para a sua empresa, junto com todos os arquivos. Na Quintão Design, isso faz parte de todo projeto.'],
     ],
-    closing: 'O valor certo é aquele que entrega uma marca à altura do que o seu negócio já é. <a href="/contato.html">Conte o seu momento</a> e montamos uma proposta sob medida.',
+    closing: 'O valor certo é aquele que entrega uma marca à altura do que o seu negócio já é. <a href="/contato">Conte o seu momento</a> e montamos uma proposta sob medida.',
   },
   {
     slug: 'o-que-e-identidade-visual', title: 'O que é identidade visual (e o que vem num projeto completo)',
@@ -283,13 +283,13 @@ window.POSTS = [
         </ul>`,
       ]],
       ['Na prática: como os elementos trabalham juntos', [
-        'Um bom exemplo é a <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>: uma coroa sobre o bowl transforma o nome em imagem, e as ondas e cores quentes e frias criam um sistema que funciona na tampa da embalagem, no uniforme e no ícone do delivery.',
-        'Na <a href="/projetos/garden-idiomas.html">Garden Idiomas</a>, o grafismo das aspas em grande escala virou moldura para palavras e para os rostos dos alunos. E na <a href="/projetos/caires-engenharia.html">Caires Engenharia</a>, as barras diagonais do símbolo seguem legíveis tanto bordadas num colete quanto aplicadas numa fachada.',
+        'Um bom exemplo é a <a href="/projetos/kingdom-poke">Kingdom Poke</a>: uma coroa sobre o bowl transforma o nome em imagem, e as ondas e cores quentes e frias criam um sistema que funciona na tampa da embalagem, no uniforme e no ícone do delivery.',
+        'Na <a href="/projetos/garden-idiomas">Garden Idiomas</a>, o grafismo das aspas em grande escala virou moldura para palavras e para os rostos dos alunos. E na <a href="/projetos/caires-engenharia">Caires Engenharia</a>, as barras diagonais do símbolo seguem legíveis tanto bordadas num colete quanto aplicadas numa fachada.',
         'Em todos os casos, a força não está em um elemento isolado, e sim na combinação: é o sistema que faz o cliente reconhecer a marca em qualquer lugar.',
       ]],
       ['Manual de marca: o que é e por que importa', [
         'O manual de marca é o documento que explica como usar a identidade: espaço mínimo ao redor do logo, tamanho mínimo, cores, combinações permitidas, usos proibidos e exemplos de aplicação.',
-        'Ele é o que mantém a marca consistente depois que o projeto termina, quando outras pessoas (a equipe, a gráfica, quem cuida das redes sociais) passam a produzir materiais. Falamos mais sobre isso em <a href="/insights/o-que-um-bom-manual-de-marca-resolve.html">o que um bom manual de marca resolve</a>.',
+        'Ele é o que mantém a marca consistente depois que o projeto termina, quando outras pessoas (a equipe, a gráfica, quem cuida das redes sociais) passam a produzir materiais. Falamos mais sobre isso em <a href="/insights/o-que-um-bom-manual-de-marca-resolve">o que um bom manual de marca resolve</a>.',
       ]],
       ['Aplicações: onde a marca precisa funcionar', [
         'Uma identidade visual só prova o seu valor quando sai do arquivo e vai para o mundo. Por isso, um projeto completo inclui as aplicações mais importantes para o negócio, como:',
@@ -299,11 +299,11 @@ window.POSTS = [
           <li class="t12">Ponto de venda: fachada, sinalização, cardápio, embalagens, sacolas.</li>
           <li class="t12">Equipe e frota: uniformes, crachás, adesivos de veículos.</li>
         </ul>`,
-        'A escolha depende de onde o seu cliente encontra a sua empresa. Um <a href="/projetos/acougue-boi-gordo.html">açougue de bairro</a> precisa de fachada e embalagem; uma empresa de engenharia precisa de proposta comercial, placa de obra e uniforme.',
+        'A escolha depende de onde o seu cliente encontra a sua empresa. Um <a href="/projetos/acougue-boi-gordo">açougue de bairro</a> precisa de fachada e embalagem; uma empresa de engenharia precisa de proposta comercial, placa de obra e uniforme.',
       ]],
       ['Por que a estratégia vem antes do desenho', [
         'Uma identidade visual bonita, mas sem estratégia, é só decoração. Antes de desenhar, é preciso saber para quem a marca fala, o que a diferencia dos concorrentes e como ela quer ser percebida. É isso que dá critério para cada escolha de cor, letra e forma.',
-        'Não por acaso, todo projeto da Quintão Design começa por um diagnóstico do negócio e do mercado. Explicamos o porquê em <a href="/insights/quando-estrategia-vem-antes-do-design.html">quando a estratégia vem antes do design</a>.',
+        'Não por acaso, todo projeto da Quintão Design começa por um diagnóstico do negócio e do mercado. Explicamos o porquê em <a href="/insights/quando-estrategia-vem-antes-do-design">quando a estratégia vem antes do design</a>.',
       ]],
       ['Como saber se a sua identidade visual funciona', [
         'Faça um teste rápido com estas perguntas:',
@@ -313,16 +313,16 @@ window.POSTS = [
           <li class="t12">A marca se diferencia dos concorrentes que ficam lado a lado com você?</li>
           <li class="t12">O visual combina com o preço e a qualidade que você cobra?</li>
         </ul>`,
-        'Se a resposta for “não” para duas ou mais, talvez seja hora de rever a marca. Veja também os <a href="/insights/rebranding-sinais-que-sua-marca-precisa-mudar.html">sinais de que um rebranding pode ser necessário</a>.',
+        'Se a resposta for “não” para duas ou mais, talvez seja hora de rever a marca. Veja também os <a href="/insights/rebranding-sinais-que-sua-marca-precisa-mudar">sinais de que um rebranding pode ser necessário</a>.',
       ]],
     ],
     faq: [
       ['Identidade visual e logo são a mesma coisa?', 'Não. O logo é uma das peças da identidade visual. A identidade é o sistema completo: logo, cores, tipografia, grafismos, estilo de imagem e as regras de uso de tudo isso.'],
       ['O que vem num projeto completo de identidade visual?', 'Normalmente: diagnóstico, logo e variações, paleta de cores, tipografia, grafismos, manual de marca, aplicações principais (como papelaria e redes sociais) e os arquivos finais com os direitos de uso.'],
       ['Quanto tempo dura uma identidade visual?', 'Uma identidade bem construída pode acompanhar a empresa por muitos anos, com pequenos ajustes ao longo do tempo. Marcas feitas sem estratégia costumam precisar ser refeitas bem antes.'],
-      ['Quanto custa uma identidade visual?', 'Depende do escopo. Explicamos as faixas mais comuns e o que entra em cada uma no artigo <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.'],
+      ['Quanto custa uma identidade visual?', 'Depende do escopo. Explicamos as faixas mais comuns e o que entra em cada uma no artigo <a href="/insights/quanto-custa-uma-identidade-visual">quanto custa uma identidade visual</a>.'],
     ],
-    closing: 'Uma identidade visual é o jeito mais rápido de o cliente entender quem você é. <a href="/contato.html">Vamos desenhar a sua?</a>',
+    closing: 'Uma identidade visual é o jeito mais rápido de o cliente entender quem você é. <a href="/contato">Vamos desenhar a sua?</a>',
   },
   {
     slug: 'rebranding-sinais-que-sua-marca-precisa-mudar', title: 'Rebranding: 7 sinais de que sua marca precisa ser atualizada',
@@ -353,16 +353,16 @@ window.POSTS = [
       ]],
       ['Por onde começar', [
         'O primeiro passo é olhar a marca com distância: como ela aparece nos lugares onde o cliente decide (Instagram, Google, fachada, proposta) e como ela se compara aos concorrentes. Se reconheceu dois ou mais sinais desta lista, vale uma conversa.',
-        'Veja como pensamos marcas que precisavam parecer do tamanho do negócio nos projetos da <a href="/projetos/caires-engenharia.html">Caires Engenharia</a> e do <a href="/projetos/borogodo.html">Borogodó</a>.',
+        'Veja como pensamos marcas que precisavam parecer do tamanho do negócio nos projetos da <a href="/projetos/caires-engenharia">Caires Engenharia</a> e do <a href="/projetos/borogodo">Borogodó</a>.',
       ]],
     ],
     faq: [
       ['Qual a diferença entre rebranding e refresh de marca?', 'O refresh é uma atualização: ajusta o logo, organiza cores e tipografia e cria regras, mantendo a essência. O rebranding é uma mudança mais profunda, que pode envolver posicionamento, nome e todo o sistema visual.'],
       ['Vou perder clientes se mudar a marca?', 'Não precisa. Com diagnóstico, elementos de transição e uma boa comunicação da mudança, o rebranding costuma fortalecer a relação com quem já é cliente e ajudar a atrair novos.'],
-      ['Quanto custa um rebranding?', 'Depende do escopo: um refresh custa menos que um reposicionamento completo. Veja as faixas mais comuns em <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.'],
+      ['Quanto custa um rebranding?', 'Depende do escopo: um refresh custa menos que um reposicionamento completo. Veja as faixas mais comuns em <a href="/insights/quanto-custa-uma-identidade-visual">quanto custa uma identidade visual</a>.'],
       ['Quanto tempo leva?', 'Um projeto de identidade visual costuma levar de 3 a 5 semanas. Rebrandings com estratégia mais aprofundada ou muitas aplicações podem levar mais, e a implantação nas peças do dia a dia é planejada à parte.'],
     ],
-    closing: 'Se a sua marca ainda parece menor do que o seu negócio, <a href="/contato.html">vamos conversar sobre como mudar isso</a>.',
+    closing: 'Se a sua marca ainda parece menor do que o seu negócio, <a href="/contato">vamos conversar sobre como mudar isso</a>.',
   },
   {
     slug: 'designer-de-identidade-visual-no-rio-de-janeiro', title: 'Designer de identidade visual no Rio de Janeiro: como escolher',
@@ -387,7 +387,7 @@ window.POSTS = [
           <li class="t12"><b>Marcas aplicadas:</b> fachada, embalagem, uniforme e redes sociais mostram se a identidade funciona fora do arquivo.</li>
           <li class="t12"><b>Setores parecidos com o seu:</b> não é obrigatório, mas ajuda a ver como o profissional lida com desafios próximos dos seus.</li>
         </ul>`,
-        'Nos nossos <a href="/projetos.html">projetos</a>, por exemplo, cada case mostra o contexto, o problema real, o diagnóstico, o posicionamento e as aplicações. É esse tipo de raciocínio que você deve procurar.',
+        'Nos nossos <a href="/projetos">projetos</a>, por exemplo, cada case mostra o contexto, o problema real, o diagnóstico, o posicionamento e as aplicações. É esse tipo de raciocínio que você deve procurar.',
       ]],
       ['Perguntas para fazer antes de contratar', `<ul>
           <li class="t12">Como funciona o processo, do primeiro contato à entrega?</li>
@@ -413,16 +413,16 @@ window.POSTS = [
       ]],
       ['A Quintão Design', [
         'A Quintão Design é um estúdio de branding baseado no Rio de Janeiro, fundado por Jhonattas Quintão, com mais de dez anos de experiência em identidade visual. Já criamos marcas para negócios de setores bem diferentes, como engenharia, alimentação, moda e educação.',
-        'Todo projeto começa por um diagnóstico do negócio e do mercado, passa pela estratégia e só então chega ao desenho, com aplicações pensadas para onde a marca vai viver. Conheça <a href="/sobre.html">o estúdio</a> e veja cases como a <a href="/projetos/garden-idiomas.html">Garden Idiomas</a> e a <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>.',
+        'Todo projeto começa por um diagnóstico do negócio e do mercado, passa pela estratégia e só então chega ao desenho, com aplicações pensadas para onde a marca vai viver. Conheça <a href="/sobre">o estúdio</a> e veja cases como a <a href="/projetos/garden-idiomas">Garden Idiomas</a> e a <a href="/projetos/kingdom-poke">Kingdom Poke</a>.',
       ]],
     ],
     faq: [
       ['Preciso contratar um designer da minha cidade?', 'Não é obrigatório: identidade visual funciona bem a distância. Mas, para negócios com ponto físico, como lojas e restaurantes, estar na mesma cidade facilita visitas, fotos e o acompanhamento da produção.'],
-      ['Quanto cobra um designer de identidade visual no Rio de Janeiro?', 'Os valores variam conforme o escopo e a experiência. Explicamos as faixas mais comuns em <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.'],
+      ['Quanto cobra um designer de identidade visual no Rio de Janeiro?', 'Os valores variam conforme o escopo e a experiência. Explicamos as faixas mais comuns em <a href="/insights/quanto-custa-uma-identidade-visual">quanto custa uma identidade visual</a>.'],
       ['O que deve estar no contrato?', 'Escopo detalhado, prazo, número de rodadas de ajuste, valores e forma de pagamento, lista de arquivos entregues e a transferência dos direitos de uso da marca.'],
-      ['Como começo um projeto com a Quintão Design?', 'Pelo <a href="/contato.html">formulário de contato</a> ou pelo WhatsApp. Primeiro entendemos o seu negócio; se fizer sentido para os dois lados, enviamos a proposta.'],
+      ['Como começo um projeto com a Quintão Design?', 'Pelo <a href="/contato">formulário de contato</a> ou pelo WhatsApp. Primeiro entendemos o seu negócio; se fizer sentido para os dois lados, enviamos a proposta.'],
     ],
-    closing: 'Uma boa marca começa por uma boa conversa. <a href="/contato.html">Conte o seu projeto</a> para a gente.',
+    closing: 'Uma boa marca começa por uma boa conversa. <a href="/contato">Conte o seu projeto</a> para a gente.',
   },
   {
     slug: 'identidade-visual-vai-alem-do-logo', title: 'Identidade visual vai além do logo',
@@ -441,7 +441,7 @@ window.POSTS = [
       ]],
       ['Pensar onde a marca vai aparecer', [
         'Uma boa identidade já nasce pensando em onde vai ser usada. Um logo cheio de detalhes pode ficar bonito no papel e virar uma mancha no ícone do Instagram. Uma cor pode funcionar na tela e sair diferente na gráfica.',
-        'Na <a href="/projetos/caires-engenharia.html">Caires Engenharia</a>, testamos o símbolo bordado no colete e aplicado na fachada antes de fechar o desenho. No <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>, a coroa precisava funcionar sozinha na tampa da embalagem.',
+        'Na <a href="/projetos/caires-engenharia">Caires Engenharia</a>, testamos o símbolo bordado no colete e aplicado na fachada antes de fechar o desenho. No <a href="/projetos/kingdom-poke">Kingdom Poke</a>, a coroa precisava funcionar sozinha na tampa da embalagem.',
       ]],
       ['O básico de um sistema', [
         'Para um pequeno negócio, o sistema não precisa ser enorme. O básico já muda muito:',
@@ -455,10 +455,10 @@ window.POSTS = [
       ]],
       ['Um teste rápido', [
         'Junte o que a sua empresa já produziu: posts, cartão, cardápio, fachada, uniforme. Coloque tudo lado a lado. Se parecer que veio de empresas diferentes, o que falta não é um logo novo, e sim um sistema.',
-        'Para entender cada parte com mais detalhe, leia <a href="/insights/o-que-e-identidade-visual.html">o que é identidade visual e o que vem num projeto completo</a>.',
+        'Para entender cada parte com mais detalhe, leia <a href="/insights/o-que-e-identidade-visual">o que é identidade visual e o que vem num projeto completo</a>.',
       ]],
     ],
-    closing: 'Se a sua marca ainda é só um logo, <a href="/contato.html">vamos conversar</a> sobre transformar isso num sistema que trabalhe por você.',
+    closing: 'Se a sua marca ainda é só um logo, <a href="/contato">vamos conversar</a> sobre transformar isso num sistema que trabalhe por você.',
   },
   {
     slug: 'quando-estrategia-vem-antes-do-design', title: 'Quando a estratégia vem antes do design',
@@ -478,7 +478,7 @@ window.POSTS = [
         'As respostas não precisam ser perfeitas, precisam ser honestas. São elas que dizem se a marca deve parecer sofisticada ou acessível, séria ou divertida.',
       ]],
       ['Um exemplo', [
-        'No <a href="/projetos/acougue-boi-gordo.html">Açougue Boi Gordo</a>, a primeira conversa não foi sobre desenho. Foi sobre o bairro. O açougue ia abrir perto de supermercados que vendem mais barato, então brigar por preço não fazia sentido.',
+        'No <a href="/projetos/acougue-boi-gordo">Açougue Boi Gordo</a>, a primeira conversa não foi sobre desenho. Foi sobre o bairro. O açougue ia abrir perto de supermercados que vendem mais barato, então brigar por preço não fazia sentido.',
         'A saída foi mostrar qualidade antes da primeira compra: letreiro forte, embalagem caprichada, cara de casa de carnes. Essa decisão veio da estratégia. O visual veio depois, para dar forma a ela.',
       ]],
       ['Estratégia não precisa ser pesada', [
@@ -491,10 +491,10 @@ window.POSTS = [
       ]],
       ['Como fazemos', [
         'Todo projeto da Quintão Design começa por um diagnóstico: conversa com o cliente, olhar para os concorrentes e para os lugares onde a marca vai aparecer. Só depois a gente desenha.',
-        'Dá para ver isso em cada um dos <a href="/projetos.html">projetos</a>. Se quiser saber o que entra num projeto com essa etapa, leia <a href="/insights/quanto-custa-uma-identidade-visual.html">quanto custa uma identidade visual</a>.',
+        'Dá para ver isso em cada um dos <a href="/projetos">projetos</a>. Se quiser saber o que entra num projeto com essa etapa, leia <a href="/insights/quanto-custa-uma-identidade-visual">quanto custa uma identidade visual</a>.',
       ]],
     ],
-    closing: 'Quer começar pela parte certa? <a href="/contato.html">Conte o seu momento</a>.',
+    closing: 'Quer começar pela parte certa? <a href="/contato">Conte o seu momento</a>.',
   },
   {
     slug: 'como-o-design-ajuda-negocio-local-a-ser-lembrado', title: 'Como o design ajuda um negócio local a ser lembrado',
@@ -509,7 +509,7 @@ window.POSTS = [
       ]],
       ['Ter cara própria', [
         'Em muitos setores, todo mundo usa o mesmo visual. Açougue com desenho genérico de boi, comida saudável em verde e branco, escola de idiomas com bandeiras. Quando todos se parecem, ninguém é lembrado.',
-        'No <a href="/projetos/kingdom-poke.html">Kingdom Poke</a>, fugimos do verde de “comida de dieta” e fomos para laranja, vermelho e turquesa. Na praça de alimentação, a marca aparece de longe.',
+        'No <a href="/projetos/kingdom-poke">Kingdom Poke</a>, fugimos do verde de “comida de dieta” e fomos para laranja, vermelho e turquesa. Na praça de alimentação, a marca aparece de longe.',
       ]],
       ['Repetir até virar memória', [
         'Usar sempre as mesmas cores, as mesmas letras e o mesmo jeito de falar parece repetitivo para quem faz. Para o cliente, é isso que faz a marca ficar na cabeça.',
@@ -527,10 +527,10 @@ window.POSTS = [
       ]],
       ['Quando vale investir numa marca', [
         'Se o negócio está abrindo, se cresceu e a marca ficou para trás, ou se você sente que perde clientes para concorrentes com cara mais profissional, vale olhar com calma.',
-        'O <a href="/projetos/acougue-boi-gordo.html">Açougue Boi Gordo</a> é um bom exemplo de marca pensada para o bairro, da fachada à sacola. E se a dúvida é se chegou a hora, veja <a href="/insights/rebranding-sinais-que-sua-marca-precisa-mudar.html">os sinais de que a marca precisa mudar</a>.',
+        'O <a href="/projetos/acougue-boi-gordo">Açougue Boi Gordo</a> é um bom exemplo de marca pensada para o bairro, da fachada à sacola. E se a dúvida é se chegou a hora, veja <a href="/insights/rebranding-sinais-que-sua-marca-precisa-mudar">os sinais de que a marca precisa mudar</a>.',
       ]],
     ],
-    closing: 'Tem um negócio local e quer ser lembrado? <a href="/contato.html">Fale com a gente</a>.',
+    closing: 'Tem um negócio local e quer ser lembrado? <a href="/contato">Fale com a gente</a>.',
   },
   {
     slug: 'o-que-um-bom-manual-de-marca-resolve', title: 'O que um bom manual de marca resolve',
@@ -559,14 +559,14 @@ window.POSTS = [
       ]],
       ['Não precisa ser um livro', [
         'Um manual útil é curto e fácil de consultar. Para muitos pequenos negócios, 15 ou 20 páginas resolvem. O melhor manual é o que as pessoas abrem de verdade.',
-        'Na <a href="/projetos/garden-idiomas.html">Garden Idiomas</a>, por exemplo, o manual precisava ser simples o bastante para a equipe da escola montar posts e materiais de aula sozinha.',
+        'Na <a href="/projetos/garden-idiomas">Garden Idiomas</a>, por exemplo, o manual precisava ser simples o bastante para a equipe da escola montar posts e materiais de aula sozinha.',
       ]],
       ['Quando atualizar', [
         'O manual acompanha a marca. Quando a empresa lança um produto, abre uma loja ou passa a usar um canal novo, vale acrescentar exemplos.',
-        'Ele faz parte de todo projeto de identidade da Quintão Design. Veja <a href="/insights/o-que-e-identidade-visual.html">o que mais vem num projeto completo</a>.',
+        'Ele faz parte de todo projeto de identidade da Quintão Design. Veja <a href="/insights/o-que-e-identidade-visual">o que mais vem num projeto completo</a>.',
       ]],
     ],
-    closing: 'Sua marca já existe, mas está se perdendo no dia a dia? <a href="/contato.html">A gente organiza com você</a>.',
+    closing: 'Sua marca já existe, mas está se perdendo no dia a dia? <a href="/contato">A gente organiza com você</a>.',
   },
 ];
 

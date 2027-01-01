@@ -7,7 +7,7 @@
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const B = document.body;
-/* modo leve: celular, tela de toque, economia de dados ou movimento reduzido → sem vídeo no hero, sem abertura animada e sem cursor */
+/* modo leve: celular, tela de toque, economia de dados ou movimento reduzido → sem vídeo no hero, sem abertura animada */
 const LITE = matchMedia('(max-width:760px), (hover:none), (prefers-reduced-motion:reduce)').matches || !!(navigator.connection && navigator.connection.saveData);
 const PAGE = B.dataset.page;
 const ROOT = B.dataset.root || '';
@@ -171,25 +171,10 @@ $$('.sw').forEach(el => {
 });
 
 /* ---------------------------------------------------------
-   Relógio / cursor / menu mobile
+   Relógio / menu mobile
    --------------------------------------------------------- */
 const clk = $('#clock');
 if (clk) { const tick = () => clk.textContent = new Date().toLocaleTimeString('pt-BR', { timeZone: SITE.tz, hour12: false }); tick(); setInterval(tick, 1000); }
-
-const cur = document.createElement('div'); cur.className = 'cursor'; B.appendChild(cur);
-let mx = -100, my = -100, cx = -100, cy = -100;
-addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
-addEventListener('mousedown', () => cur.classList.add('down'));
-addEventListener('mouseup', () => cur.classList.remove('down'));
-document.addEventListener('mouseover', e => {
-  cur.classList.toggle('hov', !!e.target.closest('a,button,.chip,label.search,select'));
-  cur.classList.toggle('view', !!e.target.closest('.case .card,.post'));
-});
-document.addEventListener('mouseleave', () => { mx = my = -100; });
-// cursor segue o mouse quase colado (antes .22 dava sensação de atraso); ajuste independente da taxa de quadros
-let lastT = performance.now();
-if (!LITE) (function loop(t = performance.now()) { const k = 1 - Math.pow(1 - .6, Math.min(4, (t - lastT) / 16.7)); lastT = t; cx += (mx - cx) * k; cy += (my - cy) * k; cur.style.transform = `translate3d(${cx - 8}px,${cy - 8}px,0)`; requestAnimationFrame(loop); })();
-cur.innerHTML = '<span>Ver</span>';
 
 const mbtn = $('#mbtn');
 if (mbtn) {

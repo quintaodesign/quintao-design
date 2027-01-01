@@ -20,9 +20,9 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{background:var(--bg)}
-body{background:var(--bg);color:#fff;font-family:var(--geist);-webkit-font-smoothing:antialiased;overflow-x:clip;cursor:none}
+body{background:var(--bg);color:#fff;font-family:var(--geist);-webkit-font-smoothing:antialiased;overflow-x:clip}
 body.loading{overflow:hidden}
-a,button,input,textarea{cursor:none}
+button,select,.chip,label.search{cursor:pointer}
 a{color:inherit;text-decoration:none}
 img{display:block;width:100%;height:100%;object-fit:cover;background:#1c1c1c}
 ::selection{background:var(--accent);color:#fff}
@@ -33,13 +33,6 @@ img{display:block;width:100%;height:100%;object-fit:cover;background:#1c1c1c}
 .lbl{font:400 calc(12*var(--u))/1 var(--inter);letter-spacing:-.03em;text-transform:uppercase;color:var(--w60)}
 .h74{font:400 calc(74*var(--u))/1.1 var(--geist);letter-spacing:calc(-4.5*var(--u))}
 .mute{color:var(--w60)}
-
-/* =========================================================
-   Custom cursor
-   ========================================================= */
-.cursor{position:fixed;left:0;top:0;width:16px;height:16px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;z-index:9999;transform:translate3d(-100px,-100px,0);transition:width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease)}
-.cursor.down{width:10px;height:10px;margin:3px}
-@media (hover:none){.cursor{display:none}body,a,button{cursor:auto}}
 
 /* =========================================================
    Preloader (3x3 grid → centre tile becomes hero bg)
@@ -413,10 +406,6 @@ footer{display:flex;justify-content:space-between;align-items:flex-end;padding:c
   .menu-open .mmenu .mfoot{opacity:1}
   body.menu-open{overflow:hidden}
 }
-
-/* cursor grows over interactive things */
-.cursor.hov{width:56px;height:56px;margin:-20px 0 0 -20px}
-.cursor.hov.down{width:44px;height:44px;margin:-14px 0 0 -14px}
 
 /* reel title + footer logo fit on narrow screens */
 @media (max-width:1100px){

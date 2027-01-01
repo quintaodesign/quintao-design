@@ -45,7 +45,7 @@ await Promise.all([ogDefault(), sharp(path.join(SRC, 'restaurantes/images/kingdo
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const MESES = { jan: 1, fev: 2, mar: 3, abr: 4, mai: 5, jun: 6, jul: 7, ago: 8, set: 9, out: 10, nov: 11, dez: 12 };
 const isoDate = d => { const m = d.match(/(\d{1,2}) de (\w{3})\.? de (\d{4})/); return m ? `${m[3]}-${String(MESES[m[2]]).padStart(2, '0')}-${m[1].padStart(2, '0')}` : TODAY; };
-const urlOf = rel => BASE + '/' + rel.replace(/\\/g, '/').replace(/(^|\/)index\.html$/, '$1');
+const urlOf = rel => BASE + '/' + rel.replace(/\\/g, '/').replace(/(^|\/)index\.html$/, '').replace(/\.html$/, ''); // endereços sem .html
 const ORG = {
   '@type': 'ProfessionalService', '@id': BASE + '/#org', name: SITE.name, url: BASE + '/', email: SITE.email,
   logo: BASE + '/assets/icon-600.png', image: BASE + '/og/default.jpg',
@@ -94,16 +94,16 @@ for (const file of walk(OUT)) {
       '@type': 'CreativeWork', name: `${c.name} — ${c.cat}`, headline: c.positioning.statement, description: c.summary, url,
       image: BASE + '/assets/' + c.cover, dateCreated: c.year, genre: c.cat, keywords: [c.cat, c.industry, 'branding', ...c.touchpoints].join(', '),
       inLanguage: 'pt-BR', author: { '@id': BASE + '/#jhonattas' }, creator: { '@id': BASE + '/#org' }, about: { '@type': 'Organization', name: c.name },
-    }, crumbs(['Início', BASE + '/'], ['Projetos', BASE + '/projetos.html'], [c.name, url]));
+    }, crumbs(['Início', BASE + '/'], ['Projetos', BASE + '/projetos'], [c.name, url]));
   } else if (page === 'post') {
     const p = POSTS.find(x => x.slug === slug);
     image = `${BASE}/og/insight-${slug}.jpg`; alt = p.alt; type = 'article';
     ld.push({
       '@type': 'BlogPosting', headline: p.title, description: p.excerpt, url, mainEntityOfPage: url, image: BASE + '/assets/' + p.image,
       datePublished: isoDate(p.date), dateModified: isoDate(p.date), inLanguage: 'pt-BR', keywords: p.tags.join(', '),
-      author: { '@type': 'Person', '@id': BASE + '/#jhonattas', name: 'Jhonattas Quintão', url: BASE + '/sobre.html' },
+      author: { '@type': 'Person', '@id': BASE + '/#jhonattas', name: 'Jhonattas Quintão', url: BASE + '/sobre' },
       publisher: { '@type': 'Organization', '@id': BASE + '/#org', name: SITE.name, logo: { '@type': 'ImageObject', url: BASE + '/assets/icon-600.png' } },
-    }, crumbs(['Início', BASE + '/'], ['Insights', BASE + '/insights.html'], [p.title, url]));
+    }, crumbs(['Início', BASE + '/'], ['Insights', BASE + '/insights'], [p.title, url]));
     const plain = s => s.replace(/<[^>]+>/g, '');
     if (p.faq) ld.push({ '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
   } else if (page === 'oferta') {
